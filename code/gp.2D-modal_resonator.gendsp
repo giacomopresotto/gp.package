@@ -1,0 +1,132 @@
+{
+	"patcher" : 	{
+		"fileversion" : 1,
+		"appversion" : 		{
+			"major" : 8,
+			"minor" : 6,
+			"revision" : 5,
+			"architecture" : "x64",
+			"modernui" : 1
+		}
+,
+		"classnamespace" : "dsp.gen",
+		"rect" : [ 233.0, 138.0, 1023.0, 834.0 ],
+		"bglocked" : 0,
+		"openinpresentation" : 0,
+		"default_fontsize" : 12.0,
+		"default_fontface" : 0,
+		"default_fontname" : "Arial",
+		"gridonopen" : 1,
+		"gridsize" : [ 15.0, 15.0 ],
+		"gridsnaponopen" : 1,
+		"objectsnaponopen" : 1,
+		"statusbarvisible" : 2,
+		"toolbarvisible" : 1,
+		"lefttoolbarpinned" : 0,
+		"toptoolbarpinned" : 0,
+		"righttoolbarpinned" : 0,
+		"bottomtoolbarpinned" : 0,
+		"toolbars_unpinned_last_save" : 0,
+		"tallnewobj" : 0,
+		"boxanimatetime" : 200,
+		"enablehscroll" : 1,
+		"enablevscroll" : 1,
+		"devicewidth" : 0.0,
+		"description" : "",
+		"digest" : "",
+		"tags" : "",
+		"style" : "",
+		"subpatcher_template" : "",
+		"assistshowspatchername" : 0,
+		"boxes" : [ 			{
+				"box" : 				{
+					"code" : "// Giacomo Presotto\n// Vicenza, Italia, 07 Luglio 2025\n// Made in mc.gen~ with MAX 8\n// MODELLO DI RISUONATORE BI DIMENSIONALE IN SINTESI MODALE \r\n\r\n// declare all the parameters\r\nParam Qf(600., min=0);\nParam XPposition(0, min=0, max=1);\nParam YPposition(0, min=0, max=1);\nParam Pforce(1, min=0);\r\nParam f0(220., min=0);\nParam R(1., min=0);\r\nParam damping(1., min=0);\nParam amplify(0.125, min=0);\r\nParam Ntot(24, min=0);\t\t\t\t\t// N_tot\r\n\r\n\r\n// filter input/output history:\nHistory x1, x2, y1, y2;\r\n\n\n// constants\r\nn_tot = mc_channelcount/Ntot;\t\t\t// n_tot\ninterp = mstosamps(10);\nnyquist = samplerate/2;\r\n\r\n\r\n\n// instance tags\nn = wrap(mc_channel,1,(Ntot+1));\nN = floor((mc_channel/Ntot)-(1/Ntot))+1;\r\n\r\n\r\n\r\n// input signal\ninput_signal = in1;\r\n\r\n\r\n// mode frequency calculation\r\nscale_factor = sqrt(1 + pow(1/R, 2));   \t// oppure pow(R, -2)\nfn = (f0 / scale_factor) * sqrt(pow(N, 2) + pow(n/R, 2));\r\n\r\nfn_smoothed = slide(fn,interp,interp);\r\n\r\n\r\n// Q factor calculation based on contact point and damping\r\nQscale = 1-(pow(sin(N*pi*XPposition), 2) * pow(sin(n*pi*YPposition), 2));\t// calculate Q factor rescaling\nQn = Qf*pow(Qscale, Pforce);\t\t\t\t\t\t\t\t\t\t\t\t// calculate Q factor for the specific mode\r\nQn_smoothed = slide(Qn,interp,interp);\t\t\t\t\t\t\t\t\t\t// intepolate the scaled Q factor\n\r\n\r\n// input rescaling\nin_gain_n = sqrt(1+pow(Qn_smoothed, 2));\t\t\t// calculate the gain of each mode\r\ninput_signal_scaled = in_gain_n*input_signal;\t\t// rescale the input signal\r\n\r\n\r\n\r\n\r\n// reson filter from Help/Examples/gen\nx = input_signal_scaled;\t\t\t\t// input signal\ncf = fn_smoothed;\t\t\t\t\t\t// cutoff frequency\nq = Qn_smoothed;\t\t\t\t\t\t// Q factor\r\n// calculate coefficients:\r\ntwopi_over_sr = twopi/samplerate;\t\r\nbw = cf/q; \t// bandwidth\r\nr = exp(-bw*twopi_over_sr);\r\nc1 = 2*r*cos(cf*twopi_over_sr);\r\nc2 = -r*r;\r\n// generate output:\r\ny = (1-r)*(x-r*x2)+c1*y1+c2*y2;\r\n// filter history cascade:\r\ny2 = y1;\r\ny1 = y;\r\nx2 = x1;\r\nx1 = x;\r\nsimulated_mode = y;\r\n\r\n\r\n\r\n\r\n// anti-aliasing filter\nantialiasing = fn_smoothed < nyquist;\t\t\t\t\t// check if fn is above nyquist\nsimulated_mode_gated = simulated_mode * antialiasing;\t// if it is, multiply by 0\r\n\r\n\r\nmax_value = sqrt(pow(Ntot, 2) + pow(n_tot, 2));\nAn = pow(1 - (sqrt(pow(N, 2) + pow(n, 2)) / max_value), damping);\r\nsimulated_mode_dampend = simulated_mode_gated*An;\r\n\r\n\r\n// final amplitude scaling\nfinal_output = simulated_mode_dampend * amplify;\nout1 = final_output;",
+					"fontface" : 0,
+					"fontname" : "<Monospaced>",
+					"fontsize" : 12.0,
+					"id" : "obj-9",
+					"maxclass" : "codebox",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 15.0, 105.0, 885.0, 795.0 ]
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-8",
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 435.0, 45.0, 280.0, 20.0 ],
+					"text" : "This is intended to run inside of a [mc.gen~] object."
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-6",
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 15.0, 45.0, 419.0, 20.0 ],
+					"text" : "This gen patcher contains the model of a bi-dimensional modal resonator."
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontface" : 1,
+					"fontsize" : 24.0,
+					"id" : "obj-3",
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 15.0, 15.0, 309.0, 33.0 ],
+					"text" : "2D-modal_resonator"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-1",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 15.0, 915.0, 35.0, 22.0 ],
+					"text" : "out 1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-5",
+					"maxclass" : "newobj",
+					"numinlets" : 0,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 15.0, 75.0, 28.0, 22.0 ],
+					"text" : "in 1"
+				}
+
+			}
+ ],
+		"lines" : [ 			{
+				"patchline" : 				{
+					"destination" : [ "obj-9", 0 ],
+					"source" : [ "obj-5", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-1", 0 ],
+					"source" : [ "obj-9", 0 ]
+				}
+
+			}
+ ]
+	}
+
+}

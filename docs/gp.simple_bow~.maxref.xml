@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet href="./c74ref.xsl" type="text/xsl"?>
+
+<c74object name="simple_bow~"> <!-- this to exact file name of the object -->
+    
+    <digest> <!-- The digest is a super-short description used for things such as autocompletion -->
+        Violin bow simulation
+    </digest>
+    ​
+    <description> <!-- The description is a more detailed overview of the object, abstraction, or other file -->
+        This abstraction contains an extremely simplified model of a violin bow. It is intended to be used to excite resonators such as <o>gp.1D-modal_resonator~</o>.
+    </description>
+    
+    
+    
+<!--METADATA-->
+    <metadatalist> <!-- useful when searching or browsing in the file browser -->
+        <metadata name="author">Giacomo_Presotto</metadata>
+        <metadata name="tag">MAX</metadata>
+        <metadata name="tag">gen</metadata>
+    </metadatalist>
+    
+    
+    
+<!--INLETS-->
+    <inletlist>
+        <inlet id="0" type="message"> <!-- message, int, float, signal (and others)-->
+            <digest>description of inlet missing</digest>
+        </inlet>
+    </inletlist>
+    
+    
+    
+<!--OUTLETS-->
+    <outletlist>
+        <outlet id="0" type="float"> <!-- message, int, float, signal (and others)-->
+            <digest>description of outlet missing</digest>
+        </outlet>
+    </outletlist>
+    
+    
+    
+<!--ARGUMENTS-->
+
+<!--MESSAGES-->
+<methodlist>
+
+    <method name="speed">
+        <arglist>
+            <arg name="speed" type="float" />
+        </arglist>
+        <digest>
+            Movement speed of the bow
+        </digest>
+        <description>
+            An abstract value that specifies the movement speed of the bow. Values between 0. and 1. are accepted.
+        </description>
+    </method>
+    
+    <method name="pressure">
+        <arglist>
+            <arg name="speed" type="float" />
+        </arglist>
+        <digest>
+            Pressure applied by the bow
+        </digest>
+        <description>
+            An abstract value that specifies the pressure applied on the resonator by the bow. Values between 0. and 1. are accepted.
+        </description>
+    </method>
+    
+    <method name="f0">
+        <arglist>
+            <arg name="f0" type="float" />
+        </arglist>
+        <digest>
+            Fundamental frequency
+        </digest>
+        <description>
+            The fundamental frequency of the connected resonator(s). It is used to control a low-pass filter.
+        </description>
+    </method>
+    
+    <method name="Qf">
+        <arglist>
+            <arg name="Qf" type="float" />
+        </arglist>
+        <digest>
+            Q factor
+        </digest>
+        <description>
+            The Q factor of the connected resonator(s).
+        </description>
+    </method>
+
+
+</methodlist>
+
+
+    
+
+
+<!--ATTRIBUTES-->
+    <attributelist>
+​
+        <attribute name='speed' get='1' set='1' type='float' size='1' >
+            <digest>Movement speed of the bow</digest>
+            <description>An abstract value that specifies the movement speed of the bow. Values between 0. and 1. are accepted.</description>
+        </attribute>
+        
+        <attribute name='pressure' get='1' set='1' type='float' size='1' >
+            <digest>Pressure applied by the bow</digest>
+            <description>An abstract value that specifies the pressure applied on the resonator by the bow. Values between 0. and 1. are accepted.
+            </description>
+        </attribute>
+        
+        <attribute name='f0' get='1' set='1' type='float' size='1' >
+            <digest>Fundamental frequency</digest>
+            <description>The fundamental frequency of the connected resonator(s). It is used to control a low-pass filter.
+            </description>
+        </attribute>
+        
+        <attribute name='Qf' get='1' set='1' type='float' size='1' >
+            <digest>Q factor</digest>
+            <description>The Q factor of the connected resonator(s).
+            </description>
+        </attribute>
+​
+    </attributelist>
+    
+    
+
+
+
+
+<!--SEEALSO-->
+    <seealsolist>
+        <seealso name="gp.simple_mallet"/>
+        <seealso name="gp.1D-modal_resonator~"/>
+        <seealso name="gp.2D-modal_resonator~"/>
+        <seealso name="gp.resonators~"/>
+        <seealso name="gen~"/>
+        <seealso name="patcher"/>
+    </seealsolist>
+
+
+
+
+</c74object>

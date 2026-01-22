@@ -1,0 +1,155 @@
+{
+	"patcher" : 	{
+		"fileversion" : 1,
+		"appversion" : 		{
+			"major" : 8,
+			"minor" : 6,
+			"revision" : 5,
+			"architecture" : "x64",
+			"modernui" : 1
+		}
+,
+		"classnamespace" : "dsp.gen",
+		"rect" : [ 67.0, 119.0, 1023.0, 834.0 ],
+		"bglocked" : 0,
+		"openinpresentation" : 0,
+		"default_fontsize" : 12.0,
+		"default_fontface" : 0,
+		"default_fontname" : "Arial",
+		"gridonopen" : 1,
+		"gridsize" : [ 15.0, 15.0 ],
+		"gridsnaponopen" : 1,
+		"objectsnaponopen" : 1,
+		"statusbarvisible" : 2,
+		"toolbarvisible" : 1,
+		"lefttoolbarpinned" : 0,
+		"toptoolbarpinned" : 0,
+		"righttoolbarpinned" : 0,
+		"bottomtoolbarpinned" : 0,
+		"toolbars_unpinned_last_save" : 0,
+		"tallnewobj" : 0,
+		"boxanimatetime" : 200,
+		"enablehscroll" : 1,
+		"enablevscroll" : 1,
+		"devicewidth" : 0.0,
+		"description" : "",
+		"digest" : "",
+		"tags" : "",
+		"style" : "",
+		"subpatcher_template" : "",
+		"assistshowspatchername" : 0,
+		"boxes" : [ 			{
+				"box" : 				{
+					"id" : "obj-7",
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 1040.0, 300.0, 534.0, 20.0 ],
+					"text" : "Codice aggiornato al 13 gennaio 2025, viene modifica aggiungendo l'interpolazione di altre variabili"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-4",
+					"linecount" : 83,
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 1041.0, 318.0, 691.0, 1119.0 ],
+					"text" : "// Giacomo Presotto\n// Vicenza, Italia, 07 Luglio 2025\n// Made in mc.gen~ with MAX 8\n// MODELLO DI RISUONATORE MONO DIMENSIONALE IN SINTESI MODALE \n\n// declare all the parameters\nParam f0(110.,min=1);\nParam mcadams(1.);\nParam K(0.);\nParam attack(1.,min=0);\nParam release(40.,min=0);\nParam Qf(600.,min=0);\nParam Pposition(0,min=0,max=1);\nParam Pforce(1.,min=0);\nParam damping(1.);\nParam amplify(0.125,min=0);\n\n\n// filter input/output history:\nHistory x1, x2, y1, y2;\n\n// input signal\ninput_signal = in1;\n\n\n// constants and variables\nn = mc_channel;\nN = mc_channelcount;\ninterp = mstosamps(4);\nnyquist = samplerate/2;\nA = mstosamps(attack);\nR = mstosamps(release);\n\n// mode frequency calculation\nenv = slide(abs(input_signal),A,R); \t\t// envelope follower on the input signal\nmcadamst = mcadams+(env*K); \t\t\t\t// calculate the spectral expansion\nfn = f0*pow(n,mcadamst); \t\t\t\t\t// calculate mode frequency\nfn_smoothed = slide(fn, interp, interp); \t// intepolate the output\n\n\n// Q factor calculation based on contact point and damping\naXp = 1 - pow(sin(n*pi*Pposition),2); \t\t// the amplitude of each mode according to the contact point\nQXp = Qf*pow(aXp,Pforce); \t\t\t\t\t// calculate the Q according to the contact point\nQn = QXp*pow((1-((n-1)/N)),damping); \t\t\t// calculate the new Q of the damped mode\n//suggested fix: Qn = QXp*pow((1-((n-1)/N)),damping);        // new Q of the damped mode\n\nQn_smoothed = slide(Qn, interp, interp); \t//interpolate the output\n\n// input rescaling\nin_gain_n = sqrt(1+pow(Qn_smoothed,2)); \t\t// calculate the gain of each mode\ninput_signal_scaled = in_gain_n*input_signal; \t// rescale the input signal\n\n//---- reson filter from Help/Examples/gen\nx = input_signal_scaled; \t// input signal\ncf = fn_smoothed; \t\t\t// cutoff frequency\nq = Qn_smoothed; \t\t\t// Q factor\n// calculate coefficients:\ntwopi_over_sr = twopi/samplerate;\nbw = cf/q;\n// bandwidth\nr = exp(-bw*twopi_over_sr);\nc1 = 2*r*cos(cf * twopi_over_sr);\nc2 = -r*r;\n// generate output:\ny = (1-r) * (x - r*x2) + c1*y1 + c2*y2;\n// filter history cascade:\ny2 = y1; y1 = y; x2 = x1; x1 = x;\nsimulated_mode = y;\n//----\n\n// anti-aliasing filter\nantialiasing = fn_smoothed < nyquist; \t\t\t\t\t// check if fn is above nyquist\nsimulated_mode_gated = simulated_mode * antialiasing; \t// if it is, multiply by 0\n\n// dampened mode amplitude scaling\nAn = 1*pow((1-((n-1)/N)),damping)+0;\n//suggested fix: An = 1*pow((1-((n-1)/N)),damping)+0;        // new Q of the damped mode\n\nsimulated_mode_dampend = simulated_mode_gated * An;\n\n// final amplitude scaling\nfinal_output = simulated_mode_dampend * amplify;\nout1 = final_output;"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"code" : "// Giacomo Presotto\n// Vicenza, Italia, 07 Luglio 2025\n// Made in mc.gen~ with MAX 8\n// MODELLO DI RISUONATORE MONO DIMENSIONALE IN SINTESI MODALE \n\n// declare all the parameters\nParam f0(110.,min=1);\nParam mcadams(1.);\nParam K(0.);\nParam attack(1.,min=0);\nParam release(40.,min=0);\nParam Qf(600.,min=0);\nParam Pposition(0,min=0,max=1);\nParam Pforce(1.,min=0);\nParam damping(1.);\nParam amplify(0.125,min=0);\n\n\n// filter input/output history:\nHistory x1, x2, y1, y2;\n\n// input signal\ninput_signal = in1;\n\n\n// constants and variables\nn = mc_channel;\nN = mc_channelcount;\ninterp = mstosamps(4);\nnyquist = samplerate/2;\nA = mstosamps(attack);\nR = mstosamps(release);\n\n// mode frequency calculation\nenv = slide(abs(input_signal),A,R); \t\t// envelope follower on the input signal\nmcadamst = mcadams+(env*K); \t\t\t\t// calculate the spectral expansion\nfn = f0*pow(n,mcadamst); \t\t\t\t\t// calculate mode frequency\nfn_smoothed = slide(fn, interp, interp); \t// intepolate fn\n\n\n// Q factor calculation based on contact point and damping\naXp = 1 - pow(sin(n*pi*Pposition),2); \t\t// the amplitude of each mode according to the contact point\nQXp = Qf*pow(aXp,Pforce); \t\t\t\t\t// calculate the Q according to the contact point\nQn = QXp*pow((1-((n-1)/N)),damping); \t\t// calculate the new Q of the damped mode\r\n\nQn_smoothed = slide(Qn, interp, interp); \t//interpolate Qn\n\n// input rescaling\r\nin_gain_n = sqrt(1+pow(Qn,2)); \t\t\t\t\t\t\t// calculate the gain of each mode\r\nin_gain_n_smoothed = slide(in_gain_n, interp, interp);\t// interpolate in_gain_n\ninput_signal_scaled = in_gain_n_smoothed*input_signal; \t// rescale the input signal\n\r\n\n//---- reson filter from Help/Examples/gen\nx = input_signal_scaled; \t// input signal\ncf = fn_smoothed; \t\t\t// cutoff frequency\nq = Qn_smoothed; \t\t\t// Q factor\n// calculate coefficients:\ntwopi_over_sr = twopi/samplerate;\nbw = cf/q;\n// bandwidth\nr = exp(-bw*twopi_over_sr);\nc1 = 2*r*cos(cf * twopi_over_sr);\nc2 = -r*r;\n// generate output:\ny = (1-r) * (x - r*x2) + c1*y1 + c2*y2;\n// filter history cascade:\ny2 = y1; y1 = y; x2 = x1; x1 = x;\nsimulated_mode = y;\n//----\r\n\n// anti-aliasing filter\r\nantialiasing = fn_smoothed < nyquist; \t\t\t\t\t// check if fn is above nyquist\nsimulated_mode_gated = simulated_mode * antialiasing; \t// if it is, multiply by 0\n\n// dampened mode amplitude scaling\nAn = 1*pow((1-((n-1)/N)),damping)+0;\r\nAn_smoothed = slide(An, interp, interp);\t\t\t\t// interpolate An\r\n\nsimulated_mode_dampend = simulated_mode_gated * An_smoothed;\r\n\n// final amplitude scaling\r\namplify_smoothed = slide(amplify, interp, interp);\t\t// interpolate amplify\nfinal_output = simulated_mode_dampend * amplify_smoothed;\nout1 = final_output;",
+					"fontface" : 0,
+					"fontname" : "<Monospaced>",
+					"fontsize" : 12.0,
+					"id" : "obj-9",
+					"maxclass" : "codebox",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 15.0, 105.0, 885.0, 795.0 ]
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-8",
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 435.0, 45.0, 280.0, 20.0 ],
+					"text" : "This is intended to run inside of a [mc.gen~] object."
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-6",
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 15.0, 45.0, 419.0, 20.0 ],
+					"text" : "This gen patcher contains the model of a mono-dimensional modal resonator."
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontface" : 1,
+					"fontsize" : 24.0,
+					"id" : "obj-3",
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 15.0, 15.0, 309.0, 33.0 ],
+					"text" : "1D-modal_resonator"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-1",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 15.0, 915.0, 35.0, 22.0 ],
+					"text" : "out 1"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-5",
+					"maxclass" : "newobj",
+					"numinlets" : 0,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 15.0, 75.0, 28.0, 22.0 ],
+					"text" : "in 1"
+				}
+
+			}
+ ],
+		"lines" : [ 			{
+				"patchline" : 				{
+					"destination" : [ "obj-9", 0 ],
+					"source" : [ "obj-5", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-1", 0 ],
+					"source" : [ "obj-9", 0 ]
+				}
+
+			}
+ ]
+	}
+
+}
