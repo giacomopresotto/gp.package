@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet href="./c74ref.xsl" type="text/xsl"?>
+
+<c74object name="gp.onset_detector~"> <!-- this to exact file name of the object -->
+    
+    <digest> <!-- The digest is a super-short description used for things such as autocompletion -->
+        Simple onset detector
+    </digest>
+    ​
+    <description> <!-- The description is a more detailed overview of the object, abstraction, or other file -->
+        A simple onset detector. The abstraction also outputs the value derived from the internal onset detector, and the amplitude value at the time of the onset.
+    </description>
+    
+    
+    
+<!--METADATA-->
+    <metadatalist> <!-- useful when searching or browsing in the file browser -->
+        <metadata name="author">Giacomo_Presotto</metadata>
+        <metadata name="tag">MAX</metadata>
+        <metadata name="tag">gen</metadata>
+    </metadatalist>
+    
+    
+    
+<!--INLETS-->
+    <inletlist>
+        <inlet id="0" type="message"> <!-- message, int, float, signal (and others)-->
+            <digest>description of inlet missing</digest>
+        </inlet>
+    </inletlist>
+    
+    
+    
+<!--OUTLETS-->
+    <outletlist>
+        <outlet id="0" type="float"> <!-- message, int, float, signal (and others)-->
+            <digest>description of outlet missing</digest>
+        </outlet>
+    </outletlist>
+    
+    
+    
+<!--ARGUMENTS-->
+
+<!--MESSAGES-->
+<methodlist>
+
+    <method name="attack">
+        <arglist>
+            <arg name="attack" type="float" />
+        </arglist>
+        <digest>
+            Attack in milliseconds
+        </digest>
+        <description>
+            The attack time of the internal envelope follower, in milliseconds.
+        </description>
+    </method>
+
+    <method name="release">
+        <arglist>
+            <arg name="release" type="float" />
+        </arglist>
+        <digest>
+            Release in milliseconds
+        </digest>
+        <description>
+            The release time of the internal envelope follower, in milliseconds.
+        </description>
+    </method>
+
+    <method name="threshold">
+        <arglist>
+            <arg name="threshold" type="float" />
+        </arglist>
+        <digest>
+            Threshold in dB
+        </digest>
+        <description>
+            The threshold of the onset detector, specified in dB. Note that the detection is not based on the absolute value of the envelope follower, but on the delta of it.
+        </description>
+    </method>
+
+    <method name="debounce">
+        <arglist>
+            <arg name="debounce" type="float" />
+        </arglist>
+        <digest>
+            Debounce time in milliseconds
+        </digest>
+        <description>
+            The minimum time between one onset and the next. This is useful to avoid multiple detection of the onset.
+        </description>
+    </method>
+    
+</methodlist>
+
+<!--ATTRIBUTES-->
+    <attributelist>
+
+        <attribute name='attack' get='1' set='1' type='float' size='1'>
+            <digest>Attack in milliseconds</digest>
+            <description>The attack time of the internal envelope follower, in milliseconds.</description>
+        </attribute>
+
+        <attribute name='release' get='1' set='1' type='float' size='1'>
+            <digest>Release in milliseconds</digest>
+            <description>The release time of the internal envelope follower, in milliseconds.</description>
+        </attribute>
+
+        <attribute name='threshold' get='1' set='1' type='float' size='1'>
+            <digest>Threshold in dB</digest>
+            <description>The threshold of the onset detector, specified in dB. Note that the detection is not based on the absolute value of the envelope follower, but on the delta of it.</description>
+        </attribute>
+
+        <attribute name='debounce' get='1' set='1' type='float' size='1'>
+            <digest>Debounce time in milliseconds</digest>
+            <description>The minimum time between one onset and the next. This is useful to avoid multiple detection of the onset.</description>
+        </attribute>
+
+    </attributelist>
+
+
+
+
+
+<!--SEEALSO-->
+    <seealsolist>
+        <seealso name="gp.resonators~"/>
+        <seealso name="gen~"/>
+        <seealso name="patcher"/>
+    </seealsolist>
+
+
+
+
+</c74object>

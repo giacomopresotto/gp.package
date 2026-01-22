@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet href="./c74ref.xsl" type="text/xsl"?>
+
+<c74object name="gp.1D_modal_resonator~"> <!-- this to exact file name of the object -->
+    
+    <digest> <!-- The digest is a super-short description used for things such as autocompletion -->
+        Mono-dimensional modal resonator
+    </digest>
+    ​
+    <description> <!-- The description is a more detailed overview of the object, abstraction, or other file -->
+        This abstraction contains the model of a mono-dimensional modal resonator. This can be used to simulate vibrating strings or other resonant objects.
+        The model is implemented inside a <o>mc.gen~</o> object, using only the codebox.
+    </description>
+    
+    
+    
+<!--METADATA-->
+    <metadatalist> <!-- useful when searching or browsing in the file browser -->
+        <metadata name="author">Giacomo_Presotto</metadata>
+        <metadata name="tag">MAX</metadata>
+        <metadata name="tag">gen</metadata>
+    </metadatalist>
+    
+    
+    
+<!--INLETS-->
+    <inletlist>
+        <inlet id="0" type="message"> <!-- message, int, float, signal (and others)-->
+            <digest>description of inlet missing</digest>
+        </inlet>
+    </inletlist>
+    
+    
+    
+<!--OUTLETS-->
+    <outletlist>
+        <outlet id="0" type="float"> <!-- message, int, float, signal (and others)-->
+            <digest>description of outlet missing</digest>
+        </outlet>
+    </outletlist>
+    
+    
+    
+<!--ARGUMENTS-->
+    <objarglist>
+        <objarg name="modes" optional="0" type="int"> <!-- message, int, float, signal (and others)-->
+                <digest>Total number of modes</digest>
+                <description>The first and only argument sets the total number of simulated modes. This abstraction contains a <o>mc.gen~</o> object, with the number of channels equal to this argument.</description>
+        </objarg>
+    </objarglist>
+
+
+
+<!--MESSAGES-->
+<methodlist>
+
+    <method name="f0">
+        <arglist>
+            <arg name="f0" type="float" />
+        </arglist>
+        <digest>
+            Fundamental
+        </digest>
+        <description>
+            The fundamental frequency of the model.
+        </description>
+    </method>
+
+    <method name="Qf">
+        <arglist>
+            <arg name="Qf" type="float" />
+        </arglist>
+        <digest>
+            Default Q factor
+        </digest>
+        <description>
+            The default Q factor of each mode.
+        </description>
+    </method>
+
+    <method name="damping">
+        <arglist>
+            <arg name="damping" type="float" />
+        </arglist>
+        <digest>
+            The damping factor
+        </digest>
+        <description>
+            The damping factor. A high value corresponds with more attenuation of the higher frequencies of the model and vice-versa.
+        </description>
+    </method>
+
+    <method name="mcadams">
+        <arglist>
+            <arg name="mcadams" type="float" />
+        </arglist>
+        <digest>
+            Default mcadams' factor
+        </digest>
+        <description>
+            The default mcadams' factor of the model.
+        </description>
+    </method>
+
+    <method name="attack">
+        <arglist>
+            <arg name="attack" type="float" />
+        </arglist>
+        <digest>
+            Attack in milliseconds
+        </digest>
+        <description>
+            The attack in milliseconds of the envelope follower modulating the spectral expansion.
+        </description>
+    </method>
+
+    <method name="release">
+        <arglist>
+            <arg name="release" type="float" />
+        </arglist>
+        <digest>
+            Release in millisecods
+        </digest>
+        <description>
+            The release in milliseconds of the envelope follower modulating the spectral expansion.
+        </description>
+    </method>
+
+    <method name="K">
+        <arglist>
+            <arg name="K" type="float" />
+        </arglist>
+        <digest>
+            "Elasticity"
+        </digest>
+        <description>
+            The amount of modulation of the spectral expansion by the internal envelope follower.
+        </description>
+    </method>
+
+    <method name="Pforce">
+        <arglist>
+            <arg name="Pforce" type="float" />
+        </arglist>
+        <digest>
+            Damping amount
+        </digest>
+        <description>
+            The amount of damping imposed by damper placed on a specific point of the string.
+        </description>
+    </method>
+
+    <method name="Pposition">
+        <arglist>
+            <arg name="Pposition" type="float" />
+        </arglist>
+        <digest>
+            Damper position
+        </digest>
+        <description>
+            The position of a damper on the length of the string, normalized between 0 and 1.
+        </description>
+    </method>
+
+    <method name="amplify">
+        <arglist>
+            <arg name="amplify" type="float" />
+        </arglist>
+        <digest>
+            Amplification of the output
+        </digest>
+        <description>
+            The linear amplification of the output signal of the model. This acts as a multipier of the output.
+        </description>
+    </method>
+
+    <method name="chans">
+        <arglist>
+            <arg name="chans" type="int" />
+        </arglist>
+        <digest>
+            Number of simulated modes
+        </digest>
+        <description>
+            Set the total number of simulated modes. This argument sets the number of channel of a &lt;o&gt;mc.gen~&lt;/o&gt; object contained in this abstraction.
+        </description>
+    </method>
+    
+    <method name="open">
+        <arglist>
+            <arg name="open" type="symbol" />
+        </arglist>
+        <digest>
+            Open the gen patcher
+        </digest>
+        <description>
+            The "open" message directly open the gen patcher inside the abstraction.
+        </description>
+    </method>
+
+</methodlist>
+
+
+    
+
+
+<!--ATTRIBUTES-->
+    <attributelist>
+​
+        <attribute name='f0' get='1' set='1' type='float' size='1' >
+            <digest>Fundamental</digest>
+            <description>The fundamental frequency of the model.</description>
+        </attribute>
+​
+        <attribute name='Qf' get='1' set='1' type='float' size='1' >
+            <digest>Default Q factor</digest>
+            <description>The default Q factor of each mode.</description>
+        </attribute>
+​
+        <attribute name='damping' get='1' set='1' type='float' size='1' >
+            <digest>The damping factor</digest>
+            <description>The damping factor. A high value corresponds with more attenuation of the higher frequencies of the model and vice-versa. </description>
+        </attribute>
+        
+        <attribute name='mcadams' get='1' set='1' type='float' size='1' >
+            <digest>Default mcadams' factor</digest>
+            <description>The default mcadams' factor of the model.</description>
+        </attribute>
+        
+        <attribute name='attack' get='1' set='1' type='float' size='1' >
+            <digest>Attack in milliseconds</digest>
+            <description>The attack in milliseconds of the envelope follower modulating the spectral expansion.</description>
+        </attribute>
+        
+        <attribute name='release' get='1' set='1' type='float' size='1' >
+            <digest>Release in millisecods</digest>
+            <description>The release in milliseconds of the envelope follower modulating the spectral expansion.</description>
+        </attribute>
+        
+        <attribute name='K' get='1' set='1' type='float' size='1' >
+            <digest>"Elasticity"</digest>
+            <description>The amount of modulation of the spectral expansion by the internal envelope follower.</description>
+        </attribute>
+        
+        <attribute name='Pforce' get='1' set='1' type='float' size='1' >
+            <digest>Damping amount</digest>
+            <description>The amount of damping imposed by damper placed on a specific point of the string.</description>
+        </attribute>
+        
+        <attribute name='Pposition' get='1' set='1' type='float' size='1' >
+            <digest>Damper position</digest>
+            <description>The position of a damper on the lenght of the string, normalised between 0 and 1.</description>
+        </attribute>
+        
+        <attribute name='amplify' get='1' set='1' type='float' size='1' >
+            <digest>Amplification of the output</digest>
+            <description>The linear amplification of the output signal of the model. This acts as a multipier of the output.</description>
+        </attribute>
+        
+        <attribute name='chans' get='1' set='1' type='int' size='1' >
+            <digest>Number of simulated modes</digest>
+            <description>Set the total number of simulated modes. This argument sets the number of channel of a <o>mc.gen~</o> object contained in this abstraction.</description>
+        </attribute>
+​
+    </attributelist>
+
+
+
+
+<!--SEEALSO-->
+    <seealsolist>
+        <seealso name="gp.2D-modal_resonator¥"/>
+        <seealso name="gp.simple_mallet¥"/>
+        <seealso name="mc.gen~"/>
+        <seealso name="patcher"/>
+    </seealsolist>
+
+
+
+
+</c74object>
