@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 184.0, 660.0, 856.0, 475.0 ],
+		"rect" : [ 64.0, 220.0, 1339.0, 449.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -40,12 +40,25 @@
 		"assistshowspatchername" : 0,
 		"boxes" : [ 			{
 				"box" : 				{
+					"bubble" : 1,
+					"id" : "obj-30",
+					"linecount" : 5,
+					"maxclass" : "comment",
+					"numinlets" : 1,
+					"numoutlets" : 0,
+					"patching_rect" : [ 1086.0, 195.0, 240.0, 78.0 ],
+					"text" : "this is necessary because normally \"audio must be restarted when the voice attribute is changed\", resulting in a abnormal behaviour of the firts poly~ voice when it is not done."
+				}
+
+			}
+, 			{
+				"box" : 				{
 					"id" : "obj-26",
 					"maxclass" : "newobj",
 					"numinlets" : 4,
 					"numoutlets" : 1,
 					"outlettype" : [ "multichannelsignal" ],
-					"patching_rect" : [ 855.0, 420.0, 70.0, 22.0 ],
+					"patching_rect" : [ 975.0, 360.0, 109.0, 22.0 ],
 					"text" : "mc.pack~ 4"
 				}
 
@@ -57,7 +70,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 5,
 					"outlettype" : [ "signal", "signal", "signal", "signal", "signal" ],
-					"patching_rect" : [ 855.0, 375.0, 84.0, 22.0 ],
+					"patching_rect" : [ 945.0, 330.0, 139.0, 22.0 ],
 					"text" : "mc.unpack~ 5"
 				}
 
@@ -69,7 +82,7 @@
 					"numinlets" : 5,
 					"numoutlets" : 1,
 					"outlettype" : [ "multichannelsignal" ],
-					"patching_rect" : [ 915.0, 149.838709890842438, 70.0, 22.0 ],
+					"patching_rect" : [ 945.0, 240.0, 139.0, 22.0 ],
 					"text" : "mc.pack~ 5"
 				}
 
@@ -81,7 +94,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 4,
 					"outlettype" : [ "signal", "signal", "signal", "signal" ],
-					"patching_rect" : [ 915.0, 120.0, 84.0, 22.0 ],
+					"patching_rect" : [ 975.0, 210.0, 109.0, 22.0 ],
 					"text" : "mc.unpack~ 4"
 				}
 
@@ -93,7 +106,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 660.0, 135.0, 90.0, 22.0 ],
+					"patching_rect" : [ 825.0, 240.0, 90.0, 22.0 ],
 					"text" : "prepend voices"
 				}
 
@@ -105,7 +118,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "int" ],
-					"patching_rect" : [ 660.0, 105.434782445430756, 29.5, 22.0 ],
+					"patching_rect" : [ 825.0, 210.0, 29.5, 22.0 ],
 					"text" : "+ 1"
 				}
 
@@ -117,42 +130,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "" ],
-					"patching_rect" : [ 660.0, 75.0, 73.0, 22.0 ],
+					"patching_rect" : [ 825.0, 180.0, 73.0, 22.0 ],
 					"text" : "route voices"
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-9",
-					"maxclass" : "meter~",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "float" ],
-					"patching_rect" : [ 1215.0, 75.0, 150.0, 315.0 ]
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-8",
-					"maxclass" : "meter~",
-					"numinlets" : 1,
-					"numoutlets" : 1,
-					"outlettype" : [ "float" ],
-					"patching_rect" : [ 945.0, 270.0, 150.0, 315.0 ]
-				}
-
-			}
-, 			{
-				"box" : 				{
-					"id" : "obj-5",
-					"maxclass" : "newobj",
-					"numinlets" : 2,
-					"numoutlets" : 1,
-					"outlettype" : [ "multichannelsignal" ],
-					"patching_rect" : [ 915.0, 90.0, 107.0, 22.0 ],
-					"text" : "mc.*~ 1 @chans 4"
 				}
 
 			}
@@ -304,26 +283,26 @@
 			}
 , 			{
 				"box" : 				{
-					"comment" : "",
+					"comment" : "(multi-channel signal) Input",
 					"id" : "obj-7",
 					"index" : 2,
 					"maxclass" : "inlet",
 					"numinlets" : 0,
 					"numoutlets" : 1,
 					"outlettype" : [ "multichannelsignal" ],
-					"patching_rect" : [ 855.0, 45.0, 30.0, 30.0 ]
+					"patching_rect" : [ 975.0, 165.0, 30.0, 30.0 ]
 				}
 
 			}
 , 			{
 				"box" : 				{
-					"comment" : "",
+					"comment" : "(multi-channel signal) Output",
 					"id" : "obj-19",
 					"index" : 1,
 					"maxclass" : "outlet",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 855.0, 270.0, 30.0, 30.0 ]
+					"patching_rect" : [ 975.0, 405.0, 30.0, 30.0 ]
 				}
 
 			}
@@ -376,7 +355,7 @@
 			}
 , 			{
 				"box" : 				{
-					"comment" : "",
+					"comment" : "(message) Parameters control",
 					"id" : "obj-13",
 					"index" : 1,
 					"maxclass" : "inlet",
@@ -406,8 +385,8 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "multichannelsignal" ],
-					"patching_rect" : [ 855.0, 180.0, 296.0, 22.0 ],
-					"text" : "mc.poly~ gp.resonators-poly 16 @args #0 @steal 1"
+					"patching_rect" : [ 945.0, 285.0, 360.0, 22.0 ],
+					"text" : "mc.poly~ gp.resonators-poly 16 @args #0 @steal 1 @parallel 1"
 				}
 
 			}
@@ -449,16 +428,7 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-19", 0 ],
-					"order" : 1,
-					"source" : [ "obj-2", 0 ]
-				}
-
-			}
-, 			{
-				"patchline" : 				{
-					"destination" : [ "obj-8", 0 ],
-					"order" : 0,
+					"destination" : [ "obj-28", 0 ],
 					"source" : [ "obj-2", 0 ]
 				}
 
@@ -515,8 +485,22 @@
 			}
 , 			{
 				"patchline" : 				{
+					"destination" : [ "obj-2", 0 ],
+					"source" : [ "obj-24", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
 					"destination" : [ "obj-17", 0 ],
 					"source" : [ "obj-25", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-19", 0 ],
+					"source" : [ "obj-26", 0 ]
 				}
 
 			}
@@ -699,22 +683,6 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-23", 0 ],
-					"order" : 1,
-					"source" : [ "obj-5", 0 ]
-				}
-
-			}
-, 			{
-				"patchline" : 				{
-					"destination" : [ "obj-9", 0 ],
-					"order" : 0,
-					"source" : [ "obj-5", 0 ]
-				}
-
-			}
-, 			{
-				"patchline" : 				{
 					"destination" : [ "obj-10", 0 ],
 					"source" : [ "obj-6", 1 ]
 				}
@@ -722,7 +690,7 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-2", 0 ],
+					"destination" : [ "obj-23", 0 ],
 					"source" : [ "obj-7", 0 ]
 				}
 
