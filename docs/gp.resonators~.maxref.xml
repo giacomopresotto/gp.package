@@ -215,6 +215,30 @@
             The "open" message directly open the gen patcher inside the abstraction.
         </description>
     </method>
+    
+    <method name="alpha">
+        <arglist>
+            <arg name="alpha" type="float" />
+        </arglist>
+        <digest>
+            Cella G-series alpha
+        </digest>
+        <description>
+            none
+        </description>
+    </method>
+    
+    <method name="gamma">
+        <arglist>
+            <arg name="gamma" type="float" />
+        </arglist>
+        <digest>
+            Cella G-series gamma
+        </digest>
+        <description>
+            none
+        </description>
+    </method>
 
 </methodlist>
 
@@ -293,6 +317,16 @@
         <attribute name='voices' get='1' set='1' type='int' size='1' >
             <digest>Number of models</digest>
             <description>Set the number of simulated models. This is the maximum polyphony of the instrument.</description>
+        </attribute>
+        
+        <attribute name='alpha' get='1' set='1' type='int' size='1' >
+            <digest>Cella G-series alpha</digest>
+            <description>none</description>
+        </attribute>
+        
+        <attribute name='gamma' get='1' set='1' type='int' size='1' >
+            <digest>Cella G-series gamma</digest>
+            <description>none</description>
         </attribute>
 ​
     </attributelist>

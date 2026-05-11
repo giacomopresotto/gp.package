@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 184.0, 660.0, 856.0, 475.0 ],
+		"rect" : [ 255.0, 532.0, 856.0, 475.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -224,11 +224,11 @@
 				"box" : 				{
 					"comment" : "",
 					"id" : "obj-7",
-					"index" : 2,
+					"index" : 0,
 					"maxclass" : "inlet",
 					"numinlets" : 0,
 					"numoutlets" : 1,
-					"outlettype" : [ "multichannelsignal" ],
+					"outlettype" : [ "" ],
 					"patching_rect" : [ 855.0, 45.0, 30.0, 30.0 ]
 				}
 
@@ -237,7 +237,7 @@
 				"box" : 				{
 					"comment" : "",
 					"id" : "obj-19",
-					"index" : 1,
+					"index" : 0,
 					"maxclass" : "outlet",
 					"numinlets" : 1,
 					"numoutlets" : 0,
@@ -263,8 +263,8 @@
 					"numinlets" : 15,
 					"numoutlets" : 15,
 					"outlettype" : [ "", "", "", "", "", "", "", "", "", "", "", "", "", "", "" ],
-					"patching_rect" : [ 2.0, 120.0, 653.0, 22.0 ],
-					"text" : "routepass Qf damping mcadams attack release K Pforce Pposition amplify chans vibrato_amp vibrato_freq pitches voices"
+					"patching_rect" : [ 2.0, 120.0, 594.166666666666629, 22.0 ],
+					"text" : "routepass Qf damping mcadams attack release K Pforce Pposition amplify chans alpha gamma pitches voices"
 				}
 
 			}
@@ -296,7 +296,7 @@
 				"box" : 				{
 					"comment" : "",
 					"id" : "obj-13",
-					"index" : 1,
+					"index" : 0,
 					"maxclass" : "inlet",
 					"numinlets" : 0,
 					"numoutlets" : 1,
@@ -578,7 +578,36 @@
 				}
 
 			}
- ]
+ ],
+		"dependency_cache" : [ 			{
+				"name" : "gp.1D-modal_resonator.gendsp",
+				"bootpath" : "~/Documents/Max 8/Packages/gp.package/code",
+				"patcherrelativepath" : "../code",
+				"type" : "gDSP",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "gp.1D-modal_resonator~.maxpat",
+				"bootpath" : "~/Documents/Max 8/Packages/gp.package/patchers",
+				"patcherrelativepath" : ".",
+				"type" : "JSON",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "gp.resonators-poly.maxpat",
+				"bootpath" : "~/Documents/Max 8/Packages/gp.package/patchers",
+				"patcherrelativepath" : ".",
+				"type" : "JSON",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "thru.maxpat",
+				"bootpath" : "C74:/patchers/m4l/Pluggo for Live resources/patches",
+				"type" : "JSON",
+				"implicit" : 1
+			}
+ ],
+		"autosave" : 0
 	}
 
 }

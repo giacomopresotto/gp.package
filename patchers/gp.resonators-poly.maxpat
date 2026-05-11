@@ -212,6 +212,10 @@
 					"numoutlets" : 1,
 					"outlettype" : [ "signal" ],
 					"patching_rect" : [ 15.0, 30.0, 35.0, 22.0 ],
+					"saved_object_attributes" : 					{
+						"attr_comment" : ""
+					}
+,
 					"text" : "in~ 1"
 				}
 
@@ -247,8 +251,8 @@
 					"numinlets" : 13,
 					"numoutlets" : 13,
 					"outlettype" : [ "", "", "", "", "", "", "", "", "", "", "", "", "" ],
-					"patching_rect" : [ 165.0, 300.0, 581.0, 22.0 ],
-					"text" : "routepass Qf damping mcadams attack release K Pforce Pposition amplify chans vibrato_amp vibrato_freq"
+					"patching_rect" : [ 165.0, 300.0, 581.500000000000114, 22.0 ],
+					"text" : "routepass Qf damping mcadams attack release K Pforce Pposition amplify chans alpha gamma"
 				}
 
 			}
@@ -283,10 +287,6 @@
 					"numinlets" : 1,
 					"numoutlets" : 0,
 					"patching_rect" : [ 15.0, 464.48275351524353, 42.0, 22.0 ],
-					"saved_object_attributes" : 					{
-						"attr_comment" : ""
-					}
-,
 					"text" : "out~ 1"
 				}
 
@@ -542,7 +542,29 @@
 				}
 
 			}
- ]
+ ],
+		"dependency_cache" : [ 			{
+				"name" : "gp.1D-modal_resonator.gendsp",
+				"bootpath" : "~/Documents/Max 8/Packages/gp.package/code",
+				"patcherrelativepath" : "../code",
+				"type" : "gDSP",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "gp.1D-modal_resonator~.maxpat",
+				"bootpath" : "~/Documents/Max 8/Packages/gp.package/patchers",
+				"patcherrelativepath" : ".",
+				"type" : "JSON",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "thru.maxpat",
+				"bootpath" : "C74:/patchers/m4l/Pluggo for Live resources/patches",
+				"type" : "JSON",
+				"implicit" : 1
+			}
+ ],
+		"autosave" : 0
 	}
 
 }
