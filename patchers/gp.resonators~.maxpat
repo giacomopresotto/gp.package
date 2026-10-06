@@ -224,11 +224,11 @@
 				"box" : 				{
 					"comment" : "(multi-channel signal) Input",
 					"id" : "obj-7",
-					"index" : 2,
+					"index" : 0,
 					"maxclass" : "inlet",
 					"numinlets" : 0,
 					"numoutlets" : 1,
-					"outlettype" : [ "signal" ],
+					"outlettype" : [ "" ],
 					"patching_rect" : [ 945.0, 165.0, 30.0, 30.0 ]
 				}
 
@@ -237,7 +237,7 @@
 				"box" : 				{
 					"comment" : "(multi-channel signal) Output",
 					"id" : "obj-19",
-					"index" : 1,
+					"index" : 0,
 					"maxclass" : "outlet",
 					"numinlets" : 1,
 					"numoutlets" : 0,
@@ -296,7 +296,7 @@
 				"box" : 				{
 					"comment" : "(message) Parameters control",
 					"id" : "obj-13",
-					"index" : 1,
+					"index" : 0,
 					"maxclass" : "inlet",
 					"numinlets" : 0,
 					"numoutlets" : 1,
@@ -324,8 +324,8 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "multichannelsignal" ],
-					"patching_rect" : [ 945.0, 285.0, 360.0, 22.0 ],
-					"text" : "mc.poly~ gp.resonators-poly 16 @args #0 @steal 1 @parallel 1"
+					"patching_rect" : [ 945.0, 285.0, 347.0, 22.0 ],
+					"text" : "mc.poly~ gp.resonators-poly 24 @args #0 @steal 1 @parallel 1"
 				}
 
 			}
@@ -557,7 +557,36 @@
 				}
 
 			}
- ]
+ ],
+		"dependency_cache" : [ 			{
+				"name" : "gp.1D-modal_resonator.gendsp",
+				"bootpath" : "~/Documents/Max 8/Packages/gp.package/code",
+				"patcherrelativepath" : "../code",
+				"type" : "gDSP",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "gp.1D-modal_resonator~.maxpat",
+				"bootpath" : "~/Documents/Max 8/Packages/gp.package/patchers",
+				"patcherrelativepath" : ".",
+				"type" : "JSON",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "gp.resonators-poly.maxpat",
+				"bootpath" : "~/Documents/Max 8/Packages/gp.package/patchers",
+				"patcherrelativepath" : ".",
+				"type" : "JSON",
+				"implicit" : 1
+			}
+, 			{
+				"name" : "thru.maxpat",
+				"bootpath" : "C74:/patchers/m4l/Pluggo for Live resources/patches",
+				"type" : "JSON",
+				"implicit" : 1
+			}
+ ],
+		"autosave" : 0
 	}
 
 }
