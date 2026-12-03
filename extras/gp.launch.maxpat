@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 244.0, 271.0, 775.0, 345.0 ],
+		"rect" : [ 404.0, 312.0, 775.0, 345.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 1,
 		"default_fontsize" : 12.0,
@@ -102,7 +102,7 @@
 					"patching_rect" : [ 75.0, 15.0, 90.0, 90.0 ],
 					"pic" : "/Users/giacomo/Documents/Max 8/Packages/gp.package/icon.png",
 					"presentation" : 1,
-					"presentation_rect" : [ 75.0, 15.0, 90.0, 90.0 ]
+					"presentation_rect" : [ 75.0, 25.0, 90.0, 90.0 ]
 				}
 
 			}
@@ -150,7 +150,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 180.0, 75.0, 421.0, 22.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 180.0, 75.0, 421.0, 22.0 ],
+					"presentation_rect" : [ 180.0, 85.0, 421.0, 22.0 ],
 					"saved_attribute_attributes" : 					{
 						"textcolor" : 						{
 							"expression" : "themecolor.theme_textcolor_inverse"
@@ -407,7 +407,7 @@
 					"numoutlets" : 0,
 					"patching_rect" : [ 180.0, 15.0, 240.0, 53.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 180.0, 15.0, 240.0, 53.0 ],
+					"presentation_rect" : [ 180.0, 25.0, 240.0, 53.0 ],
 					"saved_attribute_attributes" : 					{
 						"textcolor" : 						{
 							"expression" : "themecolor.theme_textcolor_inverse"
