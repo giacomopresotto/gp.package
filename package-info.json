@@ -1,7 +1,7 @@
 {
 	"name" : "gp.package",
 	"displayname" : "",
-	"version" : "0.1",
+	"version" : "0.2",
 	"author" : "Giacomo Presotto",
 	"authors" : [  ],
 	"description" : "A collection of abstractions of modal syntehsis models and utilities.",
