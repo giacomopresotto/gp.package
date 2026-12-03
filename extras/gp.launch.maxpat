@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 404.0, 312.0, 775.0, 345.0 ],
+		"rect" : [ 740.0, 83.0, 775.0, 345.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 1,
 		"default_fontsize" : 12.0,
@@ -41,12 +41,59 @@
 		"title" : "gp.package",
 		"boxes" : [ 			{
 				"box" : 				{
+					"id" : "obj-11",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 90.0, 345.0, 115.0, 22.0 ],
+					"text" : "prepend loadunique"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"bgcolor" : [ 0.34902, 0.34902, 0.34902, 1.0 ],
+					"fontface" : 1,
+					"fontsize" : 14.0,
+					"id" : "obj-6",
+					"maxclass" : "textbutton",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 90.0, 150.0, 180.0, 30.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 90.0, 150.0, 180.0, 30.0 ],
+					"saved_attribute_attributes" : 					{
+						"bgcolor" : 						{
+							"expression" : "themecolor.theme_elementcolor"
+						}
+,
+						"textoncolor" : 						{
+							"expression" : "themecolor.theme_textcolor_inverse"
+						}
+,
+						"textovercolor" : 						{
+							"expression" : "themecolor.theme_selectioncolor"
+						}
+
+					}
+,
+					"text" : "gp.tutorial",
+					"textoncolor" : [ 0.968627, 0.968627, 0.968627, 1.0 ],
+					"usetextovercolor" : 1
+				}
+
+			}
+, 			{
+				"box" : 				{
 					"id" : "obj-10",
 					"maxclass" : "message",
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 615.0, 19.0, 93.0, 22.0 ],
+					"patching_rect" : [ 660.0, 75.0, 93.0, 22.0 ],
 					"text" : "title gp.package"
 				}
 
@@ -58,7 +105,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "bang" ],
-					"patching_rect" : [ 480.0, 15.0, 58.0, 22.0 ],
+					"patching_rect" : [ 495.0, 15.0, 58.0, 22.0 ],
 					"text" : "loadbang"
 				}
 
@@ -72,7 +119,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 480.0, 45.0, 261.0, 21.0 ],
+					"patching_rect" : [ 495.0, 45.0, 261.0, 21.0 ],
 					"text" : "window constrain 775 345 775 345, window exec"
 				}
 
@@ -84,7 +131,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "" ],
-					"patching_rect" : [ 615.0, 75.0, 67.0, 22.0 ],
+					"patching_rect" : [ 660.0, 105.0, 67.0, 22.0 ],
 					"save" : [ "#N", "thispatcher", ";", "#Q", "end", ";" ],
 					"text" : "thispatcher"
 				}
@@ -99,7 +146,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "jit_matrix" ],
-					"patching_rect" : [ 75.0, 15.0, 90.0, 90.0 ],
+					"patching_rect" : [ 75.0, 25.0, 90.0, 90.0 ],
 					"pic" : "/Users/giacomo/Documents/Max 8/Packages/gp.package/icon.png",
 					"presentation" : 1,
 					"presentation_rect" : [ 75.0, 25.0, 90.0, 90.0 ]
@@ -117,9 +164,9 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 300.0, 150.0, 180.0, 45.0 ],
+					"patching_rect" : [ 300.0, 210.0, 180.0, 45.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 300.0, 150.0, 180.0, 45.0 ],
+					"presentation_rect" : [ 300.0, 210.0, 180.0, 45.0 ],
 					"saved_attribute_attributes" : 					{
 						"bgcolor" : 						{
 							"expression" : "themecolor.theme_elementcolor"
@@ -148,7 +195,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 180.0, 75.0, 421.0, 22.0 ],
+					"patching_rect" : [ 180.0, 85.0, 421.0, 22.0 ],
 					"presentation" : 1,
 					"presentation_rect" : [ 180.0, 85.0, 421.0, 22.0 ],
 					"saved_attribute_attributes" : 					{
@@ -279,9 +326,9 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 300.0, 210.0, 180.0, 45.0 ],
+					"patching_rect" : [ 300.0, 270.0, 180.0, 45.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 300.0, 210.0, 180.0, 45.0 ],
+					"presentation_rect" : [ 300.0, 270.0, 180.0, 45.0 ],
 					"saved_attribute_attributes" : 					{
 						"bgcolor" : 						{
 							"expression" : "themecolor.theme_elementcolor"
@@ -314,9 +361,9 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 90.0, 210.0, 180.0, 45.0 ],
+					"patching_rect" : [ 90.0, 270.0, 180.0, 45.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 90.0, 210.0, 180.0, 45.0 ],
+					"presentation_rect" : [ 90.0, 270.0, 180.0, 45.0 ],
 					"saved_attribute_attributes" : 					{
 						"bgcolor" : 						{
 							"expression" : "themecolor.theme_elementcolor"
@@ -349,9 +396,9 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 90.0, 150.0, 180.0, 45.0 ],
+					"patching_rect" : [ 90.0, 210.0, 180.0, 45.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 90.0, 150.0, 180.0, 45.0 ],
+					"presentation_rect" : [ 90.0, 210.0, 180.0, 45.0 ],
 					"saved_attribute_attributes" : 					{
 						"bgcolor" : 						{
 							"expression" : "themecolor.theme_elementcolor"
@@ -380,7 +427,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 300.0, 285.0, 79.0, 22.0 ],
+					"patching_rect" : [ 210.0, 345.0, 79.0, 22.0 ],
 					"text" : "prepend help"
 				}
 
@@ -392,7 +439,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 300.0, 315.0, 51.0, 22.0 ],
+					"patching_rect" : [ 90.0, 390.0, 51.0, 22.0 ],
 					"text" : "pcontrol"
 				}
 
@@ -405,7 +452,7 @@
 					"maxclass" : "comment",
 					"numinlets" : 1,
 					"numoutlets" : 0,
-					"patching_rect" : [ 180.0, 15.0, 240.0, 53.0 ],
+					"patching_rect" : [ 180.0, 25.0, 240.0, 53.0 ],
 					"presentation" : 1,
 					"presentation_rect" : [ 180.0, 25.0, 240.0, 53.0 ],
 					"saved_attribute_attributes" : 					{
@@ -456,6 +503,13 @@
 				"patchline" : 				{
 					"destination" : [ "obj-3", 0 ],
 					"source" : [ "obj-10", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-7", 0 ],
+					"source" : [ "obj-11", 0 ]
 				}
 
 			}
@@ -521,6 +575,13 @@
 				"patchline" : 				{
 					"destination" : [ "obj-3", 0 ],
 					"source" : [ "obj-55", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-11", 0 ],
+					"source" : [ "obj-6", 1 ]
 				}
 
 			}

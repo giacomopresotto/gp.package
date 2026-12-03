@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 188.0, 275.0, 1038.0, 598.0 ],
+		"rect" : [ 134.0, 178.0, 1038.0, 598.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -58,7 +58,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 188.0, 301.0, 1038.0, 572.0 ],
+						"rect" : [ 134.0, 204.0, 1038.0, 572.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -489,7 +489,6 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 555.0, 300.0, 255.0, 65.0 ],
-									"presentation_linecount" : 2,
 									"text" : "The parameter @voices sets the polyphony of the instrument.\nThe parameter @chans sets the number of simulated modes for each voice.",
 									"textjustification" : 1
 								}
@@ -498,9 +497,9 @@
 , 							{
 								"box" : 								{
 									"angle" : 270.0,
-									"bgcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+									"bgcolor" : [ 0.235, 0.235, 0.235, 1.0 ],
 									"border" : 1,
-									"bordercolor" : [ 0.75, 0.75, 0.75, 1.0 ],
+									"bordercolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"id" : "obj-23",
 									"maxclass" : "panel",
 									"mode" : 0,

@@ -313,8 +313,8 @@
 					"numinlets" : 1,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "" ],
-					"patching_rect" : [ 330.0, 60.0, 389.0, 22.0 ],
-					"text" : "patcherargs @f0 110 @Qf 800 @speed 0.125 @pressure 0 @sustain 1"
+					"patching_rect" : [ 330.0, 60.0, 396.0, 22.0 ],
+					"text" : "patcherargs @f0 3200 @Qf 800 @speed 0.125 @pressure 0 @sustain 1"
 				}
 
 			}

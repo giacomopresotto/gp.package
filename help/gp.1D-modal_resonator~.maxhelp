@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 247.0, 539.0, 1038.0, 674.0 ],
+		"rect" : [ 134.0, 178.0, 1038.0, 674.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -399,7 +399,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 0.0, 26.0, 1038.0, 648.0 ],
+						"rect" : [ 134.0, 204.0, 1038.0, 648.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -445,9 +445,9 @@
 , 							{
 								"box" : 								{
 									"angle" : 270.0,
-									"bgcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+									"bgcolor" : [ 0.235, 0.235, 0.235, 1.0 ],
 									"border" : 1,
-									"bordercolor" : [ 0.75, 0.75, 0.75, 1.0 ],
+									"bordercolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"id" : "obj-23",
 									"maxclass" : "panel",
 									"mode" : 0,
@@ -1700,7 +1700,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 247.0, 565.0, 1038.0, 648.0 ],
+						"rect" : [ 0.0, 26.0, 1038.0, 648.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 13.0,

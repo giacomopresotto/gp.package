@@ -1073,7 +1073,7 @@
 							}
 , 							{
 								"box" : 								{
-									"bgcolor" : [ 0.34902, 0.34902, 0.34902, 1.0 ],
+									"bgcolor" : [ 0.221327066888467, 0.221327006361825, 0.221327022178404, 1.0 ],
 									"fontface" : 1,
 									"fontsize" : 13.0,
 									"id" : "obj-22",
@@ -1101,7 +1101,7 @@
 									}
 ,
 									"text" : "gp.onset_detector~",
-									"textoncolor" : [ 0.968627, 0.968627, 0.968627, 1.0 ],
+									"textoncolor" : [ 0.9, 0.9, 0.9, 1.0 ],
 									"usetextovercolor" : 1
 								}
 
@@ -1568,7 +1568,7 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 45.0, 330.0, 257.0, 79.0 ],
+									"patching_rect" : [ 45.0, 330.0, 260.0, 79.0 ],
 									"text" : "The parameter @voices defines how may instances of resonators to create inside the abstraction. The @pitches parameter then sets the fundamental pitches for each resonator as a MIDI value.",
 									"textjustification" : 1
 								}
@@ -1577,9 +1577,9 @@
 , 							{
 								"box" : 								{
 									"angle" : 270.0,
-									"bgcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+									"bgcolor" : [ 0.235, 0.235, 0.235, 1.0 ],
 									"border" : 1,
-									"bordercolor" : [ 0.75, 0.75, 0.75, 1.0 ],
+									"bordercolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"id" : "obj-23",
 									"maxclass" : "panel",
 									"mode" : 0,
@@ -2360,8 +2360,8 @@
 									"numinlets" : 2,
 									"numoutlets" : 1,
 									"outlettype" : [ "multichannelsignal" ],
-									"patching_rect" : [ 30.0, 405.0, 96.0, 23.0 ],
-									"text" : "gp.resonators~"
+									"patching_rect" : [ 30.0, 405.0, 160.0, 23.0 ],
+									"text" : "gp.resonators~ @voices 3"
 								}
 
 							}

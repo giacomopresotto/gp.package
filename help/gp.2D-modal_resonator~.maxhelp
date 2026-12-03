@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 229.0, 297.0, 1036.0, 670.0 ],
+		"rect" : [ 134.0, 178.0, 1036.0, 670.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -1232,7 +1232,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 229.0, 323.0, 1036.0, 644.0 ],
+						"rect" : [ 134.0, 204.0, 1036.0, 644.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -1262,6 +1262,22 @@
 						"showontab" : 1,
 						"assistshowspatchername" : 0,
 						"boxes" : [ 							{
+								"box" : 								{
+									"autofit" : 1,
+									"forceaspect" : 1,
+									"id" : "obj-1",
+									"maxclass" : "fpic",
+									"numinlets" : 1,
+									"numoutlets" : 1,
+									"outlettype" : [ "jit_matrix" ],
+									"patching_rect" : [ 930.0, 540.0, 90.0, 90.0 ],
+									"pic" : "/Users/giacomo/Documents/Max 8/Packages/gp.package/icon.png",
+									"presentation" : 1,
+									"presentation_rect" : [ 90.0, 40.0, 90.0, 90.0 ]
+								}
+
+							}
+, 							{
 								"box" : 								{
 									"fontsize" : 13.0,
 									"id" : "obj-9",
