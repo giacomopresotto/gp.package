@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 740.0, 83.0, 775.0, 345.0 ],
+		"rect" : [ 452.0, 362.0, 775.0, 345.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 1,
 		"default_fontsize" : 12.0,
@@ -40,6 +40,41 @@
 		"assistshowspatchername" : 0,
 		"title" : "gp.package",
 		"boxes" : [ 			{
+				"box" : 				{
+					"bgcolor" : [ 0.34902, 0.34902, 0.34902, 1.0 ],
+					"fontface" : 1,
+					"fontsize" : 14.0,
+					"id" : "obj-12",
+					"maxclass" : "textbutton",
+					"numinlets" : 1,
+					"numoutlets" : 3,
+					"outlettype" : [ "", "", "int" ],
+					"parameter_enable" : 0,
+					"patching_rect" : [ 90.0, 285.0, 180.0, 30.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 90.0, 285.0, 180.0, 30.0 ],
+					"saved_attribute_attributes" : 					{
+						"bgcolor" : 						{
+							"expression" : "themecolor.theme_elementcolor"
+						}
+,
+						"textoncolor" : 						{
+							"expression" : "themecolor.theme_textcolor_inverse"
+						}
+,
+						"textovercolor" : 						{
+							"expression" : "themecolor.theme_selectioncolor"
+						}
+
+					}
+,
+					"text" : "gp.gssd~",
+					"textoncolor" : [ 0.968627, 0.968627, 0.968627, 1.0 ],
+					"usetextovercolor" : 1
+				}
+
+			}
+, 			{
 				"box" : 				{
 					"id" : "obj-11",
 					"maxclass" : "newobj",
@@ -164,9 +199,9 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 300.0, 210.0, 180.0, 45.0 ],
+					"patching_rect" : [ 300.0, 285.0, 180.0, 30.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 300.0, 210.0, 180.0, 45.0 ],
+					"presentation_rect" : [ 300.0, 285.0, 180.0, 30.0 ],
 					"saved_attribute_attributes" : 					{
 						"bgcolor" : 						{
 							"expression" : "themecolor.theme_elementcolor"
@@ -221,9 +256,9 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 510.0, 210.0, 180.0, 45.0 ],
+					"patching_rect" : [ 510.0, 240.0, 180.0, 30.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 510.0, 210.0, 180.0, 45.0 ],
+					"presentation_rect" : [ 510.0, 240.0, 180.0, 30.0 ],
 					"saved_attribute_attributes" : 					{
 						"bgcolor" : 						{
 							"expression" : "themecolor.theme_elementcolor"
@@ -256,9 +291,9 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 510.0, 270.0, 180.0, 45.0 ],
+					"patching_rect" : [ 510.0, 285.0, 180.0, 30.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 510.0, 270.0, 180.0, 45.0 ],
+					"presentation_rect" : [ 510.0, 285.0, 180.0, 30.0 ],
 					"saved_attribute_attributes" : 					{
 						"bgcolor" : 						{
 							"expression" : "themecolor.theme_elementcolor"
@@ -291,9 +326,9 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 510.0, 150.0, 180.0, 45.0 ],
+					"patching_rect" : [ 510.0, 195.0, 180.0, 30.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 510.0, 150.0, 180.0, 45.0 ],
+					"presentation_rect" : [ 510.0, 195.0, 180.0, 30.0 ],
 					"saved_attribute_attributes" : 					{
 						"bgcolor" : 						{
 							"expression" : "themecolor.theme_elementcolor"
@@ -326,9 +361,9 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 300.0, 270.0, 180.0, 45.0 ],
+					"patching_rect" : [ 300.0, 240.0, 180.0, 30.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 300.0, 270.0, 180.0, 45.0 ],
+					"presentation_rect" : [ 300.0, 240.0, 180.0, 30.0 ],
 					"saved_attribute_attributes" : 					{
 						"bgcolor" : 						{
 							"expression" : "themecolor.theme_elementcolor"
@@ -361,9 +396,9 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 90.0, 270.0, 180.0, 45.0 ],
+					"patching_rect" : [ 90.0, 240.0, 180.0, 30.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 90.0, 270.0, 180.0, 45.0 ],
+					"presentation_rect" : [ 90.0, 240.0, 180.0, 30.0 ],
 					"saved_attribute_attributes" : 					{
 						"bgcolor" : 						{
 							"expression" : "themecolor.theme_elementcolor"
@@ -396,9 +431,9 @@
 					"numoutlets" : 3,
 					"outlettype" : [ "", "", "int" ],
 					"parameter_enable" : 0,
-					"patching_rect" : [ 90.0, 210.0, 180.0, 45.0 ],
+					"patching_rect" : [ 90.0, 195.0, 180.0, 30.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 90.0, 210.0, 180.0, 45.0 ],
+					"presentation_rect" : [ 90.0, 195.0, 180.0, 30.0 ],
 					"saved_attribute_attributes" : 					{
 						"bgcolor" : 						{
 							"expression" : "themecolor.theme_elementcolor"
@@ -510,6 +545,13 @@
 				"patchline" : 				{
 					"destination" : [ "obj-7", 0 ],
 					"source" : [ "obj-11", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-8", 0 ],
+					"source" : [ "obj-12", 1 ]
 				}
 
 			}

@@ -33,7 +33,7 @@
 	"filelist" : 	{
 		"examples" : [ "" ],
 		"externals" : [ "" ],
-		"patchers" : [ "gp.1D-modal_resonator~.maxpat", "gp.2D-modal_resonator~.maxpat", "gp.simple_mallet~.maxpat", "gp.simple_bow~.maxpat", "gp.onset_detector~.maxpat", "gp.resonators~.maxpat", "gp.harp~.maxpat" ],
+		"patchers" : [ "gp.1D-modal_resonator~.maxpat", "gp.2D-modal_resonator~.maxpat", "gp.simple_mallet~.maxpat", "gp.simple_bow~.maxpat", "gp.onset_detector~.maxpat", "gp.resonators~.maxpat", "gp.harp~.maxpat", "gp.gssd~" ],
 		"help" : [ "gp.1D-modal_resonator~.maxhelp" ],
 		"interfaces" : [ "" ],
 		"jsui" : [ "" ],

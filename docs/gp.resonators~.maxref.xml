@@ -302,7 +302,6 @@
 
 <!--SEEALSO-->
     <seealsolist>
-        <seealso name="gp.resonators~"/>
         <seealso name="gp.1D-modal_resonator~"/>
         <seealso name="gp.simple_mallet~"/>
         <seealso name="mc.poly~"/>

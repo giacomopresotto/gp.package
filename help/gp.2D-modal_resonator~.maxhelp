@@ -57,7 +57,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 0.0, 26.0, 1036.0, 644.0 ],
+						"rect" : [ 134.0, 204.0, 1036.0, 644.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -256,7 +256,7 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 10.0, 69.599853515625, 729.0, 21.0 ],
-									"text" : "Because the output of the abstraction is a multi-channel signal, this makes it possble to process each single mode separately."
+									"text" : "Because the output of the abstraction is a multi-channel signal, it is possible to process each single mode separately."
 								}
 
 							}
@@ -1232,7 +1232,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 134.0, 204.0, 1036.0, 644.0 ],
+						"rect" : [ 0.0, 26.0, 1036.0, 644.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,

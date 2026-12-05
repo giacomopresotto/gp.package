@@ -269,8 +269,8 @@
 
 <!--SEEALSO-->
     <seealsolist>
-        <seealso name="gp.2D-modal_resonator¥"/>
-        <seealso name="gp.simple_mallet¥"/>
+        <seealso name="gp.2D-modal_resonator~"/>
+        <seealso name="gp.simple_mallet~"/>
         <seealso name="mc.gen~"/>
         <seealso name="patcher"/>
     </seealsolist>

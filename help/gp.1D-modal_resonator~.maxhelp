@@ -255,8 +255,8 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 10.0, 69.599853515625, 729.0, 21.0 ],
-									"text" : "Because the output of the abstraction is a multi-channel signal, this makes it possble to process each single mode separately."
+									"patching_rect" : [ 10.0, 69.599853515625, 642.0, 21.0 ],
+									"text" : "Because the output of the abstraction is a multi-channel signal, it is possible to process each mode separately."
 								}
 
 							}

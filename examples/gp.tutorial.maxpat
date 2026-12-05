@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 799.0, 197.0, 688.0, 909.0 ],
+		"rect" : [ 838.0, 145.0, 688.0, 909.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -57,7 +57,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 799.0, 223.0, 688.0, 883.0 ],
+						"rect" : [ 0.0, 26.0, 688.0, 883.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -87,6 +87,21 @@
 						"showontab" : 1,
 						"assistshowspatchername" : 0,
 						"boxes" : [ 							{
+								"box" : 								{
+									"bubble" : 1,
+									"bubbleside" : 3,
+									"fontsize" : 13.0,
+									"id" : "obj-41",
+									"linecount" : 2,
+									"maxclass" : "comment",
+									"numinlets" : 1,
+									"numoutlets" : 0,
+									"patching_rect" : [ 50.0, 193.0, 161.0, 40.0 ],
+									"text" : "click to route the signal to different resonators"
+								}
+
+							}
+, 							{
 								"box" : 								{
 									"id" : "obj-38",
 									"maxclass" : "meter~",
@@ -146,6 +161,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-24",
+									"local" : 1,
 									"maxclass" : "mc.ezdac~",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -874,6 +890,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-77",
+									"local" : 1,
 									"maxclass" : "mc.ezdac~",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -1489,6 +1506,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-77",
+									"local" : 1,
 									"maxclass" : "mc.ezdac~",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -1712,7 +1730,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 0.0, 26.0, 688.0, 883.0 ],
+						"rect" : [ 838.0, 171.0, 688.0, 883.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -2076,7 +2094,7 @@
 													"numinlets" : 1,
 													"numoutlets" : 0,
 													"patching_rect" : [ 105.0, 321.0, 46.0, 21.0 ],
-													"text" : "< 0    -"
+													"text" : "< 0    "
 												}
 
 											}
@@ -2088,7 +2106,7 @@
 													"numinlets" : 1,
 													"numoutlets" : 0,
 													"patching_rect" : [ 105.0, 298.0, 46.0, 21.0 ],
-													"text" : "< 1    -"
+													"text" : "< 1    "
 												}
 
 											}
@@ -2100,7 +2118,7 @@
 													"numinlets" : 1,
 													"numoutlets" : 0,
 													"patching_rect" : [ 105.0, 275.0, 46.0, 21.0 ],
-													"text" : "> 1    -"
+													"text" : "> 1    "
 												}
 
 											}
@@ -2112,7 +2130,7 @@
 													"numinlets" : 1,
 													"numoutlets" : 0,
 													"patching_rect" : [ 105.0, 252.0, 46.0, 21.0 ],
-													"text" : "= 1    -"
+													"text" : "= 1    "
 												}
 
 											}
@@ -2507,6 +2525,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-77",
+									"local" : 1,
 									"maxclass" : "mc.ezdac~",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3845,7 +3864,7 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 30.0, 405.0, 266.0, 21.0 ],
-									"text" : "The next thig to do now is to try different "
+									"text" : "We can now try different"
 								}
 
 							}
@@ -4122,7 +4141,7 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 379.0, 405.0, 40.0, 21.0 ],
+									"patching_rect" : [ 290.0, 405.0, 40.0, 21.0 ],
 									"text" : "."
 								}
 
@@ -4153,7 +4172,7 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 268.0, 405.0, 118.0, 21.0 ],
+									"patching_rect" : [ 178.0, 405.0, 118.0, 21.0 ],
 									"text" : "excitation signals",
 									"textcolor" : [ 0.317647, 0.654902, 0.976471, 1.0 ]
 								}
