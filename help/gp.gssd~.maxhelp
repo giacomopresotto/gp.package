@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 134.0, 178.0, 1038.0, 674.0 ],
+		"rect" : [ 377.0, 171.0, 1038.0, 674.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -57,7 +57,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 134.0, 204.0, 1038.0, 648.0 ],
+						"rect" : [ 0.0, 26.0, 1038.0, 648.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -156,7 +156,8 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 575.0, 381.5, 152.0, 40.0 ],
-									"text" : "excite this resonator with any audio signal"
+									"text" : "excite this resonator with any audio signal",
+									"textjustification" : 1
 								}
 
 							}
@@ -389,7 +390,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 0.0, 26.0, 1038.0, 648.0 ],
+						"rect" : [ 377.0, 197.0, 1038.0, 648.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -455,8 +456,9 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 69.0, 141.5, 203.0, 40.0 ],
-									"text" : "the \"open\" message directly opens the genpatcher inside"
+									"patching_rect" : [ 69.0, 141.5, 196.0, 40.0 ],
+									"text" : "the \"open\" message directly opens the genpatcher inside",
+									"textjustification" : 1
 								}
 
 							}
@@ -469,8 +471,9 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 104.0, 186.5, 145.0, 40.0 ],
-									"text" : "double-click to open the abstraction"
+									"patching_rect" : [ 104.0, 186.5, 141.0, 40.0 ],
+									"text" : "double-click to open the abstraction",
+									"textjustification" : 1
 								}
 
 							}

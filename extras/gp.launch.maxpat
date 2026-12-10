@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 452.0, 362.0, 775.0, 345.0 ],
+		"rect" : [ 502.0, 391.0, 775.0, 345.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 1,
 		"default_fontsize" : 12.0,
@@ -154,7 +154,7 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 495.0, 45.0, 261.0, 21.0 ],
+					"patching_rect" : [ 495.0, 45.0, 264.0, 21.0 ],
 					"text" : "window constrain 775 345 775 345, window exec"
 				}
 

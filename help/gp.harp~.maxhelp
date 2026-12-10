@@ -167,7 +167,8 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 445.0, 262.0, 258.0, 40.0 ],
-									"text" : "changing this parameters completely changes the spectrum of the instrument"
+									"text" : "changing this parameters completely changes the spectrum of the instrument",
+									"textjustification" : 1
 								}
 
 							}
@@ -497,9 +498,9 @@
 , 							{
 								"box" : 								{
 									"angle" : 270.0,
-									"bgcolor" : [ 0.235, 0.235, 0.235, 1.0 ],
+									"bgcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
 									"border" : 1,
-									"bordercolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"bordercolor" : [ 0.75, 0.75, 0.75, 1.0 ],
 									"id" : "obj-23",
 									"maxclass" : "panel",
 									"mode" : 0,

@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 838.0, 145.0, 688.0, 909.0 ],
+		"rect" : [ 549.0, 156.0, 685.0, 905.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -42,6 +42,45 @@
 		"assistshowspatchername" : 0,
 		"boxes" : [ 			{
 				"box" : 				{
+					"id" : "obj-6",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "bang" ],
+					"patching_rect" : [ 255.0, 45.0, 58.0, 22.0 ],
+					"text" : "loadbang"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontname" : "Arial",
+					"fontsize" : 11.595186999999999,
+					"id" : "obj-55",
+					"maxclass" : "message",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 255.0, 75.0, 362.0, 21.0 ],
+					"text" : "window constrain 685 905 685 905, window flags float, window exec"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-5",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 2,
+					"outlettype" : [ "", "" ],
+					"patching_rect" : [ 255.0, 105.0, 67.0, 22.0 ],
+					"save" : [ "#N", "thispatcher", ";", "#Q", "end", ";" ],
+					"text" : "thispatcher"
+				}
+
+			}
+, 			{
+				"box" : 				{
 					"id" : "obj-4",
 					"maxclass" : "newobj",
 					"numinlets" : 0,
@@ -57,7 +96,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 0.0, 26.0, 688.0, 883.0 ],
+						"rect" : [ 0.0, 26.0, 685.0, 879.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -90,14 +129,16 @@
 								"box" : 								{
 									"bubble" : 1,
 									"bubbleside" : 3,
+									"fontface" : 0,
 									"fontsize" : 13.0,
 									"id" : "obj-41",
-									"linecount" : 2,
+									"linecount" : 3,
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 50.0, 193.0, 161.0, 40.0 ],
-									"text" : "click to route the signal to different resonators"
+									"patching_rect" : [ 71.0, 186.0, 138.0, 54.0 ],
+									"text" : "click and drag to route the signal to different resonators",
+									"textjustification" : 1
 								}
 
 							}
@@ -281,7 +322,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-9",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -358,7 +399,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-27",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -496,7 +537,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 0.0, 26.0, 688.0, 883.0 ],
+						"rect" : [ 0.0, 26.0, 685.0, 879.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -528,7 +569,7 @@
 						"boxes" : [ 							{
 								"box" : 								{
 									"id" : "obj-47",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -566,8 +607,9 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 157.0, 667.0, 190.0, 40.0 ],
-									"text" : "set the pressure applied by the bow on the resonator"
+									"patching_rect" : [ 157.0, 667.0, 185.0, 40.0 ],
+									"text" : "set the pressure applied by the bow on the resonator",
+									"textjustification" : 1
 								}
 
 							}
@@ -609,8 +651,9 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 112.0, 607.0, 136.0, 40.0 ],
-									"text" : "set the movement speed of the bow"
+									"patching_rect" : [ 112.0, 607.0, 132.0, 40.0 ],
+									"text" : "set the movement speed of the bow",
+									"textjustification" : 1
 								}
 
 							}
@@ -671,7 +714,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-36",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -847,7 +890,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-12",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -1065,7 +1108,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-27",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -1261,7 +1304,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 0.0, 26.0, 688.0, 883.0 ],
+						"rect" : [ 0.0, 26.0, 685.0, 879.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -1307,7 +1350,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-2",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -1339,7 +1382,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-18",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -1448,7 +1491,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-3",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -1599,7 +1642,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-48",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -1730,7 +1773,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 838.0, 171.0, 688.0, 883.0 ],
+						"rect" : [ 0.0, 26.0, 685.0, 879.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -1761,7 +1804,7 @@
 						"assistshowspatchername" : 0,
 						"boxes" : [ 							{
 								"box" : 								{
-									"bgcolor" : [ 0.34902, 0.34902, 0.34902, 1.0 ],
+									"bgcolor" : [ 0.221327066888467, 0.221327006361825, 0.221327022178404, 1.0 ],
 									"fontface" : 1,
 									"fontsize" : 13.0,
 									"id" : "obj-44",
@@ -1789,7 +1832,7 @@
 									}
 ,
 									"text" : "more_on_this",
-									"textoncolor" : [ 0.968627, 0.968627, 0.968627, 1.0 ],
+									"textoncolor" : [ 0.9, 0.9, 0.9, 1.0 ],
 									"usetextovercolor" : 1
 								}
 
@@ -1812,7 +1855,7 @@
 										}
 ,
 										"classnamespace" : "box",
-										"rect" : [ 337.0, 307.0, 407.0, 377.0 ],
+										"rect" : [ 832.0, 622.0, 407.0, 377.0 ],
 										"bglocked" : 0,
 										"openinpresentation" : 0,
 										"default_fontsize" : 12.0,
@@ -1841,6 +1884,65 @@
 										"subpatcher_template" : "",
 										"assistshowspatchername" : 0,
 										"boxes" : [ 											{
+												"box" : 												{
+													"hidden" : 1,
+													"id" : "obj-19",
+													"maxclass" : "newobj",
+													"numinlets" : 1,
+													"numoutlets" : 1,
+													"outlettype" : [ "bang" ],
+													"patching_rect" : [ 15.0, 195.0, 58.0, 22.0 ],
+													"text" : "loadbang"
+												}
+
+											}
+, 											{
+												"box" : 												{
+													"hidden" : 1,
+													"id" : "obj-18",
+													"linecount" : 4,
+													"maxclass" : "message",
+													"numinlets" : 2,
+													"numoutlets" : 1,
+													"outlettype" : [ "" ],
+													"patching_rect" : [ 15.0, 225.0, 67.0, 62.0 ],
+													"text" : "window flags float, window exec"
+												}
+
+											}
+, 											{
+												"box" : 												{
+													"hidden" : 1,
+													"id" : "obj-2",
+													"maxclass" : "newobj",
+													"numinlets" : 1,
+													"numoutlets" : 2,
+													"outlettype" : [ "", "" ],
+													"patching_rect" : [ 15.0, 315.0, 67.0, 22.0 ],
+													"save" : [ "#N", "thispatcher", ";", "#Q", "end", ";" ],
+													"text" : "thispatcher"
+												}
+
+											}
+, 											{
+												"box" : 												{
+													"id" : "obj-1",
+													"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+													"maxclass" : "live.line",
+													"numinlets" : 1,
+													"numoutlets" : 0,
+													"patching_rect" : [ 15.0, 360.0, 375.0, 15.0 ],
+													"saved_attribute_attributes" : 													{
+														"linecolor" : 														{
+															"expression" : "themecolor.theme_textcolor"
+														}
+
+													}
+
+												}
+
+											}
+, 											{
 												"box" : 												{
 													"hidden" : 1,
 													"id" : "obj-17",
@@ -1884,7 +1986,7 @@
 , 											{
 												"box" : 												{
 													"id" : "obj-48",
-													"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+													"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 													"maxclass" : "live.line",
 													"numinlets" : 1,
 													"numoutlets" : 0,
@@ -1901,13 +2003,13 @@
 											}
 , 											{
 												"box" : 												{
-													"fontface" : 2,
+													"fontface" : 3,
 													"fontsize" : 13.0,
 													"id" : "obj-12",
 													"maxclass" : "comment",
 													"numinlets" : 1,
 													"numoutlets" : 0,
-													"patching_rect" : [ 30.0, 167.0, 29.0, 21.0 ],
+													"patching_rect" : [ 30.0, 167.0, 31.0, 21.0 ],
 													"text" : "exp"
 												}
 
@@ -1920,13 +2022,13 @@
 													"numinlets" : 1,
 													"numoutlets" : 0,
 													"patching_rect" : [ 60.0, 167.0, 330.0, 21.0 ],
-													"text" : "is the spectral expansion factor, set with @mcadams"
+													"text" : "is the spectral expansion factor, set with @mcadams ."
 												}
 
 											}
 , 											{
 												"box" : 												{
-													"fontface" : 2,
+													"fontface" : 3,
 													"fontsize" : 13.0,
 													"id" : "obj-10",
 													"maxclass" : "comment",
@@ -1945,19 +2047,19 @@
 													"numinlets" : 1,
 													"numoutlets" : 0,
 													"patching_rect" : [ 60.0, 144.0, 330.0, 21.0 ],
-													"text" : "is the number of the mode"
+													"text" : "is the number of the mode;"
 												}
 
 											}
 , 											{
 												"box" : 												{
-													"fontface" : 2,
+													"fontface" : 3,
 													"fontsize" : 13.0,
 													"id" : "obj-8",
 													"maxclass" : "comment",
 													"numinlets" : 1,
 													"numoutlets" : 0,
-													"patching_rect" : [ 30.0, 121.0, 23.0, 21.0 ],
+													"patching_rect" : [ 30.0, 121.0, 25.0, 21.0 ],
 													"text" : "f0"
 												}
 
@@ -1970,19 +2072,19 @@
 													"numinlets" : 1,
 													"numoutlets" : 0,
 													"patching_rect" : [ 60.0, 121.0, 330.0, 21.0 ],
-													"text" : "is the fundamental frequency, set by the user;"
+													"text" : "is the fundamental frequency, set with @f0 ;"
 												}
 
 											}
 , 											{
 												"box" : 												{
-													"fontface" : 2,
+													"fontface" : 3,
 													"fontsize" : 13.0,
 													"id" : "obj-7",
 													"maxclass" : "comment",
 													"numinlets" : 1,
 													"numoutlets" : 0,
-													"patching_rect" : [ 30.0, 98.0, 23.0, 21.0 ],
+													"patching_rect" : [ 30.0, 98.0, 24.0, 21.0 ],
 													"text" : "fn "
 												}
 
@@ -2034,7 +2136,7 @@
 													"numinlets" : 1,
 													"numoutlets" : 0,
 													"patching_rect" : [ 15.0, 15.0, 375.0, 21.0 ],
-													"text" : "The frequencies of the modes are calculated with the formulae:"
+													"text" : "The frequency of each mode is calculated with the formulae:"
 												}
 
 											}
@@ -2151,9 +2253,9 @@
 , 											{
 												"box" : 												{
 													"angle" : 270.0,
-													"bgcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
+													"bgcolor" : [ 0.235, 0.235, 0.235, 1.0 ],
 													"border" : 1,
-													"bordercolor" : [ 0.75, 0.75, 0.75, 1.0 ],
+													"bordercolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 													"id" : "obj-31",
 													"maxclass" : "panel",
 													"mode" : 0,
@@ -2190,6 +2292,22 @@
 													"destination" : [ "obj-14", 0 ],
 													"hidden" : 1,
 													"source" : [ "obj-17", 0 ]
+												}
+
+											}
+, 											{
+												"patchline" : 												{
+													"destination" : [ "obj-2", 0 ],
+													"hidden" : 1,
+													"source" : [ "obj-18", 0 ]
+												}
+
+											}
+, 											{
+												"patchline" : 												{
+													"destination" : [ "obj-18", 0 ],
+													"hidden" : 1,
+													"source" : [ "obj-19", 0 ]
 												}
 
 											}
@@ -2278,7 +2396,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-22",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -2389,7 +2507,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-12",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -2550,7 +2668,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-74",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -2689,7 +2807,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-48",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -2946,7 +3064,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 0.0, 26.0, 688.0, 883.0 ],
+						"rect" : [ 0.0, 26.0, 685.0, 879.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -2977,8 +3095,64 @@
 						"assistshowspatchername" : 0,
 						"boxes" : [ 							{
 								"box" : 								{
+									"fontface" : 1,
+									"fontsize" : 13.0,
+									"id" : "obj-11",
+									"maxclass" : "comment",
+									"numinlets" : 1,
+									"numoutlets" : 0,
+									"patching_rect" : [ 375.0, 600.0, 110.0, 21.0 ],
+									"text" : "Post processing",
+									"textcolor" : [ 0.317647, 0.654902, 0.976471, 1.0 ]
+								}
+
+							}
+, 							{
+								"box" : 								{
+									"fontsize" : 13.0,
+									"id" : "obj-23",
+									"linecount" : 2,
+									"maxclass" : "comment",
+									"numinlets" : 1,
+									"numoutlets" : 0,
+									"patching_rect" : [ 375.0, 600.0, 189.0, 36.0 ],
+									"text" : "                           of the output signal is advised.",
+									"textjustification" : 1
+								}
+
+							}
+, 							{
+								"box" : 								{
+									"angle" : 270.0,
+									"bgcolor" : [ 0.235, 0.235, 0.235, 1.0 ],
+									"border" : 1,
+									"bordercolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"id" : "obj-25",
+									"maxclass" : "panel",
+									"mode" : 0,
+									"numinlets" : 1,
+									"numoutlets" : 0,
+									"patching_rect" : [ 375.0, 600.0, 189.0, 36.0 ],
+									"proportion" : 0.39,
+									"rounded" : 16,
+									"saved_attribute_attributes" : 									{
+										"bgfillcolor" : 										{
+											"expression" : "themecolor.theme_bubble_bgcolor"
+										}
+,
+										"bordercolor" : 										{
+											"expression" : "themecolor.theme_bubble_outlinecolor"
+										}
+
+									}
+
+								}
+
+							}
+, 							{
+								"box" : 								{
 									"id" : "obj-2",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3056,7 +3230,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-44",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3074,7 +3248,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-43",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3093,7 +3267,7 @@
 								"box" : 								{
 									"id" : "obj-42",
 									"justification" : 2,
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3112,7 +3286,7 @@
 								"box" : 								{
 									"id" : "obj-41",
 									"justification" : 2,
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3131,7 +3305,7 @@
 								"box" : 								{
 									"id" : "obj-40",
 									"justification" : 2,
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3149,7 +3323,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-39",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3167,7 +3341,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-38",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3185,7 +3359,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-37",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3203,7 +3377,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-36",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3353,7 +3527,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-19",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3423,7 +3597,7 @@
 							}
 , 							{
 								"box" : 								{
-									"bgcolor" : [ 0.34902, 0.34902, 0.34902, 1.0 ],
+									"bgcolor" : [ 0.221327066888467, 0.221327006361825, 0.221327022178404, 1.0 ],
 									"fontface" : 1,
 									"fontsize" : 13.0,
 									"id" : "obj-7",
@@ -3451,7 +3625,7 @@
 									}
 ,
 									"text" : "gp.launch",
-									"textoncolor" : [ 0.968627, 0.968627, 0.968627, 1.0 ],
+									"textoncolor" : [ 0.9, 0.9, 0.9, 1.0 ],
 									"usetextovercolor" : 1
 								}
 
@@ -3539,7 +3713,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-12",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3608,7 +3782,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-27",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3747,7 +3921,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 0.0, 26.0, 688.0, 883.0 ],
+						"rect" : [ 549.0, 182.0, 685.0, 879.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -3791,7 +3965,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-38",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -4149,7 +4323,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-25",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -4218,7 +4392,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-27",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -4439,7 +4613,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 0.0, 26.0, 688.0, 883.0 ],
+						"rect" : [ 0.0, 26.0, 685.0, 879.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -4542,7 +4716,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-35",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -4665,7 +4839,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-27",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -4683,7 +4857,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-26",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -4701,7 +4875,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-25",
-									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
+									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -4964,7 +5138,21 @@
 
 			}
  ],
-		"lines" : [  ],
+		"lines" : [ 			{
+				"patchline" : 				{
+					"destination" : [ "obj-5", 0 ],
+					"source" : [ "obj-55", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-55", 0 ],
+					"source" : [ "obj-6", 0 ]
+				}
+
+			}
+ ],
 		"parameters" : 		{
 			"obj-1::obj-59" : [ "live.gain~[7]", "level", 0 ],
 			"obj-2::obj-59" : [ "live.gain~[6]", "level", 0 ],

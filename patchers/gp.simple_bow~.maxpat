@@ -48,8 +48,9 @@
 					"numinlets" : 1,
 					"numoutlets" : 0,
 					"patching_rect" : [ 345.175321102142334, 342.629870414733887, 369.0, 27.0 ],
-					"text" : "This abstraction is still a work in progress",
-					"textcolor" : [ 0.92549, 0.364706, 0.341176, 1.0 ]
+					"text" : "under construction",
+					"textcolor" : [ 0.92549, 0.364706, 0.341176, 1.0 ],
+					"textjustification" : 1
 				}
 
 			}

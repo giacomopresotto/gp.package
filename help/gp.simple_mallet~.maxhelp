@@ -57,7 +57,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 0.0, 26.0, 841.0, 632.0 ],
+						"rect" : [ 134.0, 204.0, 841.0, 632.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -544,7 +544,8 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 69.0, 111.5, 191.0, 40.0 ],
-									"text" : "the \"open\" message directly opens the genpatcher inside"
+									"text" : "the \"open\" message directly opens the genpatcher inside",
+									"textjustification" : 1
 								}
 
 							}
@@ -558,7 +559,8 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 146.0, 156.5, 145.0, 40.0 ],
-									"text" : "double-click to open the abstraction"
+									"text" : "double-click to open the abstraction",
+									"textjustification" : 1
 								}
 
 							}
@@ -646,7 +648,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 134.0, 204.0, 841.0, 632.0 ],
+						"rect" : [ 0.0, 26.0, 841.0, 632.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 13.0,
@@ -837,7 +839,8 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 203.0, 366.5, 195.0, 40.0 ],
-									"text" : "in this example the mallet strikes a simple string model"
+									"text" : "in this example the mallet strikes a simple string model",
+									"textjustification" : 1
 								}
 
 							}

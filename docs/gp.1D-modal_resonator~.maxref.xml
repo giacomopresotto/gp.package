@@ -6,49 +6,46 @@
     <digest> <!-- The digest is a super-short description used for things such as autocompletion -->
         Mono-dimensional modal resonator
     </digest>
+
     ​
+
     <description> <!-- The description is a more detailed overview of the object, abstraction, or other file -->
         This abstraction contains the model of a mono-dimensional modal resonator. This can be used to simulate vibrating strings or other resonant objects.
         The model is implemented inside a <o>mc.gen~</o> object, using only the codebox.
     </description>
-    
-    
-    
+
+
 <!--METADATA-->
     <metadatalist> <!-- useful when searching or browsing in the file browser -->
         <metadata name="author">Giacomo_Presotto</metadata>
         <metadata name="tag">MAX</metadata>
         <metadata name="tag">gen</metadata>
     </metadatalist>
-    
-    
-    
+
+
 <!--INLETS-->
     <inletlist>
         <inlet id="0" type="message"> <!-- message, int, float, signal (and others)-->
             <digest>description of inlet missing</digest>
         </inlet>
     </inletlist>
-    
-    
-    
+
+
 <!--OUTLETS-->
     <outletlist>
         <outlet id="0" type="float"> <!-- message, int, float, signal (and others)-->
             <digest>description of outlet missing</digest>
         </outlet>
     </outletlist>
-    
-    
-    
+
+
 <!--ARGUMENTS-->
     <objarglist>
-        <objarg name="modes" optional="0" type="int"> <!-- message, int, float, signal (and others)-->
+        <objarg name="Total number of modes" optional="0" type="int"> <!-- message, int, float, signal (and others)-->
                 <digest>Total number of modes</digest>
                 <description>The first and only argument sets the total number of simulated modes. This abstraction contains a <o>mc.gen~</o> object, with the number of channels equal to this argument.</description>
         </objarg>
     </objarglist>
-
 
 
 <!--MESSAGES-->
@@ -265,8 +262,6 @@
     </attributelist>
 
 
-
-
 <!--SEEALSO-->
     <seealsolist>
         <seealso name="gp.2D-modal_resonator~"/>
@@ -274,8 +269,6 @@
         <seealso name="mc.gen~"/>
         <seealso name="patcher"/>
     </seealsolist>
-
-
 
 
 </c74object>

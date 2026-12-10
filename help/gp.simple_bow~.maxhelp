@@ -918,8 +918,9 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 85.0, 126.5, 179.0, 40.0 ],
-									"text" : "set the fundamental frequency of the resonator"
+									"patching_rect" : [ 85.0, 126.5, 180.0, 40.0 ],
+									"text" : "set the fundamental frequency of the resonator",
+									"textjustification" : 1
 								}
 
 							}
@@ -1461,7 +1462,8 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 85.0, 126.5, 224.0, 40.0 ],
-									"text" : "send the f0 parameter to both the resonator and the simple_bow"
+									"text" : "send the f0 parameter to both the resonator and the simple_bow",
+									"textjustification" : 1
 								}
 
 							}
@@ -1475,7 +1477,8 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 115.0, 186.0, 187.0, 40.0 ],
-									"text" : "only send the Qf parameter to the simple_bow"
+									"text" : "only send the Qf parameter to the simple_bow",
+									"textjustification" : 1
 								}
 
 							}
@@ -1606,7 +1609,8 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 318.0, 336.0, 238.0, 40.0 ],
-									"text" : "the second outlet is used to pass on the Qf parameter to the resonator."
+									"text" : "the second outlet is used to pass on the Qf parameter to the resonator.",
+									"textjustification" : 1
 								}
 
 							}
@@ -1976,8 +1980,9 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 127.0, 202.0, 189.0, 40.0 ],
-									"text" : "set the pressure applied by the bow on the resonator"
+									"patching_rect" : [ 127.0, 202.0, 182.0, 40.0 ],
+									"text" : "set the pressure applied by the bow on the resonator",
+									"textjustification" : 1
 								}
 
 							}
@@ -2019,8 +2024,9 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 203.0, 337.0, 195.0, 40.0 ],
-									"text" : "in this example the bow is exiting a simple string model"
+									"patching_rect" : [ 203.0, 337.0, 199.0, 40.0 ],
+									"text" : "in this example the bow is exciting a simple string model",
+									"textjustification" : 1
 								}
 
 							}
@@ -2033,8 +2039,9 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 82.0, 141.5, 136.0, 40.0 ],
-									"text" : "set the movement speed of the bow"
+									"patching_rect" : [ 82.0, 141.5, 129.0, 40.0 ],
+									"text" : "set the movement speed of the bow",
+									"textjustification" : 1
 								}
 
 							}

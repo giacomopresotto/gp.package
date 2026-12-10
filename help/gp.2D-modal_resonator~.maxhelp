@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 134.0, 178.0, 1036.0, 670.0 ],
+		"rect" : [ 474.0, 229.0, 1036.0, 670.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -57,7 +57,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 134.0, 204.0, 1036.0, 644.0 ],
+						"rect" : [ 0.0, 26.0, 1036.0, 644.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -596,7 +596,8 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 555.0, 293.0, 218.0, 40.0 ],
-									"text" : "use \"damping\" and \"Qf\" to define the resonance of the model"
+									"text" : "use \"damping\" and \"Qf\" to define the resonance of the model",
+									"textjustification" : 1
 								}
 
 							}
@@ -1036,7 +1037,8 @@
 									"numinlets" : 1,
 									"numoutlets" : 0,
 									"patching_rect" : [ 651.0, 382.0, 152.0, 40.0 ],
-									"text" : "exite this resonator with any audio signal"
+									"text" : "excite this resonator with any audio signal",
+									"textjustification" : 1
 								}
 
 							}
@@ -1232,7 +1234,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 0.0, 26.0, 1036.0, 644.0 ],
+						"rect" : [ 474.0, 255.0, 1036.0, 644.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -1298,8 +1300,9 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 69.0, 111.5, 203.0, 40.0 ],
-									"text" : "the \"open\" message directly opens the genpatcher inside"
+									"patching_rect" : [ 69.0, 111.5, 195.0, 40.0 ],
+									"text" : "the \"open\" message directly opens the genpatcher inside",
+									"textjustification" : 1
 								}
 
 							}
@@ -1312,8 +1315,9 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 196.0, 156.5, 157.0, 40.0 ],
-									"text" : "double-click to open the abstraction"
+									"patching_rect" : [ 196.0, 156.5, 143.0, 40.0 ],
+									"text" : "double-click to open the abstraction",
+									"textjustification" : 1
 								}
 
 							}
