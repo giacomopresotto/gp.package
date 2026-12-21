@@ -1,0 +1,41 @@
+FirstOrderLowPassFilter(input, fc){
+	History xP(0), yP(0);   // first stage of delay:
+	x = input;
+
+	omega = twopi * fc / samplerate;	// the normalized cut-off frequency
+	K = tan ( omega / 2 );
+	alpha = 1 + K;
+
+	a0 = 1;
+	a1 = - ( 1 - K ) / alpha;
+
+	b0 = K / alpha;
+	b1 = K / alpha;
+
+	y = ( b0 * x + b1 * xP - a1 * yP) / a0;
+
+	xP, yP = x, y;      // store delay
+
+	return y;
+}
+
+FirstOrderHighPassFilter(input, fc){
+	History xP(0), yP(0);   // first stage of delay:
+	x = input;
+
+	omega = twopi * fc / samplerate;	// the normalized cut-off frequency
+	K = tan ( omega / 2 );
+	alpha = 1 + K;
+
+	a0 = 1;
+	a1 = - ( 1 - K ) / alpha;
+
+	b0 = 1 / alpha;
+	b1 = -1 / alpha;
+
+	y = ( b0 * x + b1 * xP - a1 * yP ) / a0;
+
+	xP, yP = x, y;      // store delay
+
+	return y;
+}

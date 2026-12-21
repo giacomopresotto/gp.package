@@ -1,0 +1,53 @@
+SecondOrderLowPassFilter(input, fc, Q){
+	History xP(0), yP(0);   // first stage of delay:
+	History xPP(0), yPP(0); // second stage of delay;
+	x = input;
+
+	omega = twopi * fc / samplerate;	// the normalized cut-off frequency
+	K = tan ( omega / 2 );
+	W = pow ( K, 2 );
+	alpha = 1 + K / Q + W;
+
+	a0 = 1;
+	a1 = 2 * ( W - 1 ) / alpha;
+	a2 = ( 1 - K / Q + W ) / alpha;
+
+	b0 = W / alpha;
+	b1 = 2 * W / alpha;
+	b2 = b0;
+
+	y = b0 * x + b1 * xP + b2 * xPP - a1 * yP - a2 * yPP;
+	// H_z = ( b0 + b1P + b2PP ) / ( a0 + a1P + a2PP );	// second-order filter
+
+	xPP, yPP = xP, yP;  // store delay
+	xP, yP = x, y;      // store delay
+
+	return y;
+}
+
+SecondOrderHighPassFilter(input, fc, Q){
+	History xP(0), yP(0);   // first stage of delay:
+	History xPP(0), yPP(0); // second stage of delay;
+	x = input;
+
+	omega = twopi * fc / samplerate;	// the normalized cut-off frequency
+	K = tan ( omega / 2 );
+	W = pow ( K, 2 );
+	alpha = 1 + K / Q + W;
+
+	a0 = 1;
+	a1 = 2 * ( W - 1 ) / alpha;
+	a2 = ( 1 - K / Q + W ) / alpha;
+
+	b0 = 1 / alpha; 
+	b1 = -2 / alpha;
+	b2 = b0;
+
+	y = b0 * x + b1 * xP + b2 * xPP - a1 * yP - a2 * yPP;
+	// H_z = ( b0 + b1P + b2PP ) / ( a0 + a1P + a2PP );	// second-order filter
+
+	xPP, yPP = xP, yP;  // store delay
+	xP, yP = x, y;      // store delay
+
+	return y;
+}
