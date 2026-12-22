@@ -90,7 +90,7 @@
 				"box" : 				{
 					"comment" : "(float) Output",
 					"id" : "obj-9",
-					"index" : 0,
+					"index" : 1,
 					"maxclass" : "outlet",
 					"numinlets" : 1,
 					"numoutlets" : 0,
@@ -102,7 +102,7 @@
 				"box" : 				{
 					"comment" : "(float) Input",
 					"id" : "obj-2",
-					"index" : 0,
+					"index" : 1,
 					"maxclass" : "inlet",
 					"numinlets" : 0,
 					"numoutlets" : 1,
@@ -118,8 +118,8 @@
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "float" ],
-					"patching_rect" : [ 15.0, 120.0, 129.0, 22.0 ],
-					"text" : "gen gp.FOLPF.gendsp"
+					"patching_rect" : [ 15.0, 120.0, 185.0, 22.0 ],
+					"text" : "gen gp.FOLPF.gendsp @active 1"
 				}
 
 			}
@@ -180,23 +180,7 @@
 				}
 
 			}
- ],
-		"dependency_cache" : [ 			{
-				"name" : "FirstOrderFilters.genexpr",
-				"bootpath" : "~/Documents/Max 8/Packages/gp.package/code",
-				"patcherrelativepath" : "../code",
-				"type" : "GenX",
-				"implicit" : 1
-			}
-, 			{
-				"name" : "gp.FOLPF.gendsp",
-				"bootpath" : "~/Documents/Max 8/Packages/gp.package/code",
-				"patcherrelativepath" : "../code",
-				"type" : "gDSP",
-				"implicit" : 1
-			}
- ],
-		"autosave" : 0
+ ]
 	}
 
 }

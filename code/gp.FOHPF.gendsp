@@ -40,7 +40,7 @@
 		"assistshowspatchername" : 0,
 		"boxes" : [ 			{
 				"box" : 				{
-					"code" : "require(\"FirstOrderFilters\");\r\n\r\nParam cf(min=0, max=samplerate/2);\r\n\r\ninput_signal = in1;\r\noutput_signal = FirstOrderHighPassFilter(input_signal, cf);\r\nout1 = output_signal;",
+					"code" : "require(\"FirstOrderFilters\");\r\n\r\nParam fc(min=0, max=samplerate/2);\r\n\r\ninput_signal = in1;\r\noutput_signal = FirstOrderHighPassFilter(input_signal, fc);\r\nout1 = output_signal;",
 					"fontface" : 0,
 					"fontname" : "<Monospaced>",
 					"fontsize" : 12.0,

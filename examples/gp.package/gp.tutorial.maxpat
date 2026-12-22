@@ -10,7 +10,7 @@
 		}
 ,
 		"classnamespace" : "box",
-		"rect" : [ 549.0, 156.0, 685.0, 905.0 ],
+		"rect" : [ 550.0, 113.0, 685.0, 905.0 ],
 		"bglocked" : 0,
 		"openinpresentation" : 0,
 		"default_fontsize" : 12.0,
@@ -42,12 +42,24 @@
 		"assistshowspatchername" : 0,
 		"boxes" : [ 			{
 				"box" : 				{
+					"id" : "obj-8",
+					"maxclass" : "message",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 270.0, 60.0, 179.0, 22.0 ],
+					"text" : "window flags float, window exec"
+				}
+
+			}
+, 			{
+				"box" : 				{
 					"id" : "obj-6",
 					"maxclass" : "newobj",
 					"numinlets" : 1,
 					"numoutlets" : 1,
 					"outlettype" : [ "bang" ],
-					"patching_rect" : [ 255.0, 45.0, 58.0, 22.0 ],
+					"patching_rect" : [ 255.0, 30.0, 58.0, 22.0 ],
 					"text" : "loadbang"
 				}
 
@@ -61,8 +73,8 @@
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 255.0, 75.0, 362.0, 21.0 ],
-					"text" : "window constrain 685 905 685 905, window flags float, window exec"
+					"patching_rect" : [ 255.0, 90.0, 261.0, 21.0 ],
+					"text" : "window constrain 685 905 685 905, window exec"
 				}
 
 			}
@@ -73,7 +85,7 @@
 					"numinlets" : 1,
 					"numoutlets" : 2,
 					"outlettype" : [ "", "" ],
-					"patching_rect" : [ 255.0, 105.0, 67.0, 22.0 ],
+					"patching_rect" : [ 255.0, 120.0, 67.0, 22.0 ],
 					"save" : [ "#N", "thispatcher", ";", "#Q", "end", ";" ],
 					"text" : "thispatcher"
 				}
@@ -322,7 +334,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-9",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -399,7 +411,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-27",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -569,7 +581,7 @@
 						"boxes" : [ 							{
 								"box" : 								{
 									"id" : "obj-47",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -714,7 +726,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-36",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -890,7 +902,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-12",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -1108,7 +1120,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-27",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -1335,6 +1347,60 @@
 						"assistshowspatchername" : 0,
 						"boxes" : [ 							{
 								"box" : 								{
+									"border" : 1,
+									"evaluatehref" : 1,
+									"fontface" : 0,
+									"fontname" : "Arial",
+									"fontsize" : 13.0,
+									"id" : "obj-14",
+									"linkbold" : 1,
+									"linkcolor" : [ 0.317647, 0.654902, 0.976471, 1.0 ],
+									"maxclass" : "markup",
+									"numinlets" : 1,
+									"numoutlets" : 1,
+									"outlettype" : [ "" ],
+									"patching_rect" : [ 33.0, 121.0, 375.0, 45.0 ],
+									"saved_attribute_attributes" : 									{
+										"textcolor" : 										{
+											"expression" : "themecolor.theme_textcolor"
+										}
+
+									}
+,
+									"text" : "Use the <link href=\"; max openhelp gp.resonators~\">gp.resonators~</link> object to create multiple identical resonators, tuned to different pitches.",
+									"textcolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ]
+								}
+
+							}
+, 							{
+								"box" : 								{
+									"border" : 1,
+									"evaluatehref" : 1,
+									"fontface" : 0,
+									"fontname" : "Arial",
+									"fontsize" : 13.0,
+									"id" : "obj-30",
+									"linkbold" : 1,
+									"linkcolor" : [ 0.317647, 0.654902, 0.976471, 1.0 ],
+									"maxclass" : "markup",
+									"numinlets" : 1,
+									"numoutlets" : 1,
+									"outlettype" : [ "" ],
+									"patching_rect" : [ 33.0, 31.0, 375.0, 45.0 ],
+									"saved_attribute_attributes" : 									{
+										"textcolor" : 										{
+											"expression" : "themecolor.theme_textcolor"
+										}
+
+									}
+,
+									"text" : "There are more parameters for the <link href=\"; max openhelp gp.1D-modal_resonator~\">gp.1D-modal_resonator~</link> abstraction, that you can see in its help file.",
+									"textcolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ]
+								}
+
+							}
+, 							{
+								"box" : 								{
 									"fontsize" : 13.0,
 									"hidden" : 1,
 									"id" : "obj-6",
@@ -1350,7 +1416,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-2",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -1382,7 +1448,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-18",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -1491,7 +1557,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-3",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -1503,20 +1569,6 @@
 
 									}
 
-								}
-
-							}
-, 							{
-								"box" : 								{
-									"fontface" : 1,
-									"fontsize" : 13.0,
-									"id" : "obj-11",
-									"maxclass" : "comment",
-									"numinlets" : 1,
-									"numoutlets" : 0,
-									"patching_rect" : [ 235.0, 30.0, 162.0, 21.0 ],
-									"text" : "gp.1D-modal_resonator~",
-									"textcolor" : [ 0.317647, 0.654902, 0.976471, 1.0 ]
 								}
 
 							}
@@ -1627,22 +1679,8 @@
 							}
 , 							{
 								"box" : 								{
-									"fontface" : 1,
-									"fontsize" : 13.0,
-									"id" : "obj-50",
-									"maxclass" : "comment",
-									"numinlets" : 1,
-									"numoutlets" : 0,
-									"patching_rect" : [ 79.0, 119.0, 103.0, 21.0 ],
-									"text" : "gp.resonators~",
-									"textcolor" : [ 0.317647, 0.654902, 0.976471, 1.0 ]
-								}
-
-							}
-, 							{
-								"box" : 								{
 									"id" : "obj-48",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -1660,26 +1698,12 @@
 , 							{
 								"box" : 								{
 									"fontsize" : 13.0,
-									"id" : "obj-49",
-									"linecount" : 2,
-									"maxclass" : "comment",
-									"numinlets" : 1,
-									"numoutlets" : 0,
-									"patching_rect" : [ 30.0, 30.0, 360.0, 36.0 ],
-									"text" : "There are more parameters for the                                         abstraction, that you can see in its help file."
-								}
-
-							}
-, 							{
-								"box" : 								{
-									"fontsize" : 13.0,
 									"id" : "obj-4",
-									"linecount" : 3,
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 30.0, 105.0, 360.0, 50.0 ],
-									"text" : "One resonator is not enough.\nUse the                             to create multiple identical resonators, tuned to different pitches."
+									"patching_rect" : [ 30.0, 105.0, 360.0, 21.0 ],
+									"text" : "One resonator is not enough."
 								}
 
 							}
@@ -1773,7 +1797,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 0.0, 26.0, 685.0, 879.0 ],
+						"rect" : [ 550.0, 139.0, 685.0, 879.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -1804,7 +1828,50 @@
 						"assistshowspatchername" : 0,
 						"boxes" : [ 							{
 								"box" : 								{
-									"bgcolor" : [ 0.221327066888467, 0.221327006361825, 0.221327022178404, 1.0 ],
+									"fontsize" : 13.0,
+									"id" : "obj-14",
+									"linecount" : 2,
+									"maxclass" : "comment",
+									"numinlets" : 1,
+									"numoutlets" : 0,
+									"patching_rect" : [ 30.0, 285.0, 360.0, 36.0 ],
+									"presentation_linecount" : 2,
+									"text" : "Hear how every parameter shapes the sound of the resonator on the right."
+								}
+
+							}
+, 							{
+								"box" : 								{
+									"bubble" : 1,
+									"fontsize" : 13.0,
+									"id" : "obj-3",
+									"linecount" : 2,
+									"maxclass" : "comment",
+									"numinlets" : 1,
+									"numoutlets" : 0,
+									"patching_rect" : [ 477.0, 142.0, 140.0, 40.0 ],
+									"presentation_linecount" : 3,
+									"text" : "excite to hear parameters change",
+									"textjustification" : 1
+								}
+
+							}
+, 							{
+								"box" : 								{
+									"bubble" : 1,
+									"fontsize" : 13.0,
+									"id" : "obj-33",
+									"maxclass" : "comment",
+									"numinlets" : 1,
+									"numoutlets" : 0,
+									"patching_rect" : [ 497.0, 400.0, 112.0, 25.0 ],
+									"text" : "turn on the dsp"
+								}
+
+							}
+, 							{
+								"box" : 								{
+									"bgcolor" : [ 0.34902, 0.34902, 0.34902, 1.0 ],
 									"fontface" : 1,
 									"fontsize" : 13.0,
 									"id" : "obj-44",
@@ -1832,7 +1899,7 @@
 									}
 ,
 									"text" : "more_on_this",
-									"textoncolor" : [ 0.9, 0.9, 0.9, 1.0 ],
+									"textoncolor" : [ 0.968627, 0.968627, 0.968627, 1.0 ],
 									"usetextovercolor" : 1
 								}
 
@@ -1927,7 +1994,7 @@
 , 											{
 												"box" : 												{
 													"id" : "obj-1",
-													"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+													"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 													"maxclass" : "live.line",
 													"numinlets" : 1,
 													"numoutlets" : 0,
@@ -1986,7 +2053,7 @@
 , 											{
 												"box" : 												{
 													"id" : "obj-48",
-													"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+													"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 													"maxclass" : "live.line",
 													"numinlets" : 1,
 													"numoutlets" : 0,
@@ -2253,9 +2320,9 @@
 , 											{
 												"box" : 												{
 													"angle" : 270.0,
-													"bgcolor" : [ 0.235, 0.235, 0.235, 1.0 ],
+													"bgcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
 													"border" : 1,
-													"bordercolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+													"bordercolor" : [ 0.75, 0.75, 0.75, 1.0 ],
 													"id" : "obj-31",
 													"maxclass" : "panel",
 													"mode" : 0,
@@ -2358,6 +2425,8 @@
 									"format" : 6,
 									"id" : "obj-19",
 									"maxclass" : "flonum",
+									"maximum" : 2.0,
+									"minimum" : 0.5,
 									"numinlets" : 1,
 									"numoutlets" : 2,
 									"outlettype" : [ "", "bang" ],
@@ -2396,7 +2465,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-22",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -2432,7 +2501,7 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 100.0, 554.0, 271.0, 25.0 ],
+									"patching_rect" : [ 100.0, 569.0, 271.0, 25.0 ],
 									"text" : "higher values apply a stronger dampening "
 								}
 
@@ -2444,7 +2513,7 @@
 									"maxclass" : "newobj",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 45.0, 615.0, 129.0, 23.0 ],
+									"patching_rect" : [ 45.0, 630.0, 129.0, 23.0 ],
 									"text" : "s #0-myResonator"
 								}
 
@@ -2458,7 +2527,7 @@
 									"numinlets" : 1,
 									"numoutlets" : 1,
 									"outlettype" : [ "" ],
-									"patching_rect" : [ 45.0, 525.0, 97.0, 23.0 ],
+									"patching_rect" : [ 45.0, 540.0, 97.0, 23.0 ],
 									"text" : "loadmess 1"
 								}
 
@@ -2469,11 +2538,13 @@
 									"format" : 6,
 									"id" : "obj-9",
 									"maxclass" : "flonum",
+									"maximum" : 2.0,
+									"minimum" : 0.0,
 									"numinlets" : 1,
 									"numoutlets" : 2,
 									"outlettype" : [ "", "bang" ],
 									"parameter_enable" : 0,
-									"patching_rect" : [ 45.0, 555.0, 53.0, 23.0 ]
+									"patching_rect" : [ 45.0, 570.0, 53.0, 23.0 ]
 								}
 
 							}
@@ -2485,7 +2556,7 @@
 									"numinlets" : 2,
 									"numoutlets" : 1,
 									"outlettype" : [ "" ],
-									"patching_rect" : [ 45.0, 585.0, 76.0, 23.0 ],
+									"patching_rect" : [ 45.0, 600.0, 76.0, 23.0 ],
 									"text" : "damping $1"
 								}
 
@@ -2498,7 +2569,7 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 349.0, 480.0, 75.0, 21.0 ],
+									"patching_rect" : [ 349.0, 495.0, 75.0, 21.0 ],
 									"text" : "@damping",
 									"textcolor" : [ 0.317647, 0.654902, 0.976471, 1.0 ]
 								}
@@ -2507,11 +2578,11 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-12",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 30.0, 480.0, 300.0, 15.0 ],
+									"patching_rect" : [ 30.0, 495.0, 300.0, 15.0 ],
 									"saved_attribute_attributes" : 									{
 										"linecolor" : 										{
 											"expression" : "themecolor.theme_textcolor"
@@ -2530,7 +2601,7 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 30.0, 480.0, 390.0, 36.0 ],
+									"patching_rect" : [ 30.0, 495.0, 390.0, 36.0 ],
 									"text" : "Different modes can have different resonance. Use the    \nparameter to dampen the higher modes."
 								}
 
@@ -2567,7 +2638,7 @@
 									"maxclass" : "newobj",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 45.0, 420.0, 129.0, 23.0 ],
+									"patching_rect" : [ 45.0, 450.0, 129.0, 23.0 ],
 									"text" : "s #0-myResonator"
 								}
 
@@ -2594,7 +2665,7 @@
 									"numinlets" : 1,
 									"numoutlets" : 1,
 									"outlettype" : [ "" ],
-									"patching_rect" : [ 45.0, 330.0, 97.0, 23.0 ],
+									"patching_rect" : [ 45.0, 360.0, 97.0, 23.0 ],
 									"text" : "loadmess 1200"
 								}
 
@@ -2619,11 +2690,13 @@
 									"format" : 6,
 									"id" : "obj-84",
 									"maxclass" : "flonum",
+									"maximum" : 2400.0,
+									"minimum" : 200.0,
 									"numinlets" : 1,
 									"numoutlets" : 2,
 									"outlettype" : [ "", "bang" ],
 									"parameter_enable" : 0,
-									"patching_rect" : [ 45.0, 360.0, 53.0, 23.0 ]
+									"patching_rect" : [ 45.0, 390.0, 53.0, 23.0 ]
 								}
 
 							}
@@ -2635,7 +2708,7 @@
 									"numinlets" : 2,
 									"numoutlets" : 1,
 									"outlettype" : [ "" ],
-									"patching_rect" : [ 45.0, 390.0, 40.0, 23.0 ],
+									"patching_rect" : [ 45.0, 420.0, 40.0, 23.0 ],
 									"text" : "Qf $1"
 								}
 
@@ -2659,7 +2732,7 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 204.0, 315.0, 36.0, 21.0 ],
+									"patching_rect" : [ 204.0, 345.0, 36.0, 21.0 ],
 									"text" : "@Qf",
 									"textcolor" : [ 0.317647, 0.654902, 0.976471, 1.0 ]
 								}
@@ -2668,11 +2741,11 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-74",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 30.0, 315.0, 300.0, 15.0 ],
+									"patching_rect" : [ 30.0, 345.0, 300.0, 15.0 ],
 									"saved_attribute_attributes" : 									{
 										"linecolor" : 										{
 											"expression" : "themecolor.theme_textcolor"
@@ -2690,7 +2763,7 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 30.0, 315.0, 360.0, 21.0 ],
+									"patching_rect" : [ 30.0, 345.0, 360.0, 21.0 ],
 									"text" : "Set the global resonance with         . "
 								}
 
@@ -2769,6 +2842,8 @@
 									"format" : 6,
 									"id" : "obj-54",
 									"maxclass" : "flonum",
+									"maximum" : 4000.0,
+									"minimum" : 20.0,
 									"numinlets" : 1,
 									"numoutlets" : 2,
 									"outlettype" : [ "", "bang" ],
@@ -2807,7 +2882,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-48",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3097,6 +3172,33 @@
 								"box" : 								{
 									"fontface" : 1,
 									"fontsize" : 13.0,
+									"id" : "obj-32",
+									"maxclass" : "comment",
+									"numinlets" : 1,
+									"numoutlets" : 0,
+									"patching_rect" : [ 72.0, 60.0, 80.0, 21.0 ],
+									"text" : "gp.launch",
+									"textcolor" : [ 0.317647, 0.654902, 0.976471, 1.0 ]
+								}
+
+							}
+, 							{
+								"box" : 								{
+									"fontsize" : 13.0,
+									"id" : "obj-4",
+									"linecount" : 2,
+									"maxclass" : "comment",
+									"numinlets" : 1,
+									"numoutlets" : 0,
+									"patching_rect" : [ 30.0, 45.0, 555.0, 36.0 ],
+									"text" : "If you have correctly installed the package, you can go to your \"Extras\" menu in Max, and click on the                    patch to see every abstraction available."
+								}
+
+							}
+, 							{
+								"box" : 								{
+									"fontface" : 1,
+									"fontsize" : 13.0,
 									"id" : "obj-11",
 									"maxclass" : "comment",
 									"numinlets" : 1,
@@ -3124,9 +3226,9 @@
 , 							{
 								"box" : 								{
 									"angle" : 270.0,
-									"bgcolor" : [ 0.235, 0.235, 0.235, 1.0 ],
+									"bgcolor" : [ 1.0, 1.0, 1.0, 1.0 ],
 									"border" : 1,
-									"bordercolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"bordercolor" : [ 0.75, 0.75, 0.75, 1.0 ],
 									"id" : "obj-25",
 									"maxclass" : "panel",
 									"mode" : 0,
@@ -3152,7 +3254,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-2",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3230,7 +3332,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-44",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3248,7 +3350,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-43",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3267,7 +3369,7 @@
 								"box" : 								{
 									"id" : "obj-42",
 									"justification" : 2,
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3286,7 +3388,7 @@
 								"box" : 								{
 									"id" : "obj-41",
 									"justification" : 2,
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3305,7 +3407,7 @@
 								"box" : 								{
 									"id" : "obj-40",
 									"justification" : 2,
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3323,7 +3425,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-39",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3341,7 +3443,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-38",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3359,7 +3461,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-37",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3377,7 +3479,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-36",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3527,7 +3629,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-19",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3590,14 +3692,14 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 156.0, 99.0, 164.0, 25.0 ],
+									"patching_rect" : [ 146.0, 99.0, 164.0, 25.0 ],
 									"text" : "or you can just click me!"
 								}
 
 							}
 , 							{
 								"box" : 								{
-									"bgcolor" : [ 0.221327066888467, 0.221327006361825, 0.221327022178404, 1.0 ],
+									"bgcolor" : [ 0.34902, 0.34902, 0.34902, 1.0 ],
 									"fontface" : 1,
 									"fontsize" : 13.0,
 									"id" : "obj-7",
@@ -3625,7 +3727,7 @@
 									}
 ,
 									"text" : "gp.launch",
-									"textoncolor" : [ 0.9, 0.9, 0.9, 1.0 ],
+									"textoncolor" : [ 0.968627, 0.968627, 0.968627, 1.0 ],
 									"usetextovercolor" : 1
 								}
 
@@ -3680,7 +3782,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "" ],
 									"parameter_enable" : 0,
-									"patching_rect" : [ 213.0, 285.0, 100.0, 39.0 ]
+									"patching_rect" : [ 211.0, 285.0, 187.90899658203125, 39.0 ]
 								}
 
 							}
@@ -3713,7 +3815,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-12",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3742,33 +3844,6 @@
 							}
 , 							{
 								"box" : 								{
-									"fontface" : 1,
-									"fontsize" : 13.0,
-									"id" : "obj-5",
-									"maxclass" : "comment",
-									"numinlets" : 1,
-									"numoutlets" : 0,
-									"patching_rect" : [ 157.0, 60.0, 70.0, 21.0 ],
-									"text" : "gp.launch",
-									"textcolor" : [ 0.317647, 0.654902, 0.976471, 1.0 ]
-								}
-
-							}
-, 							{
-								"box" : 								{
-									"fontsize" : 13.0,
-									"id" : "obj-4",
-									"linecount" : 2,
-									"maxclass" : "comment",
-									"numinlets" : 1,
-									"numoutlets" : 0,
-									"patching_rect" : [ 30.0, 45.0, 480.0, 36.0 ],
-									"text" : "If you have correctly installed the package, you can go to your \"Extras\" menu in Max, and click on the                    patch to see every abstraction available."
-								}
-
-							}
-, 							{
-								"box" : 								{
 									"fontsize" : 13.0,
 									"id" : "obj-3",
 									"maxclass" : "comment",
@@ -3782,7 +3857,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-27",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -3921,7 +3996,7 @@
 						}
 ,
 						"classnamespace" : "box",
-						"rect" : [ 549.0, 182.0, 685.0, 879.0 ],
+						"rect" : [ 0.0, 26.0, 685.0, 879.0 ],
 						"bglocked" : 0,
 						"openinpresentation" : 0,
 						"default_fontsize" : 12.0,
@@ -3965,7 +4040,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-38",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -4323,7 +4398,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-25",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -4384,15 +4459,15 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 30.0, 780.0, 364.0, 65.0 ],
-									"text" : "This is starting to become usable.\nBut there is a couple of things to consider:\n - we need a fast way of making multiple iterations of our filter.\n - how do we choose how to set the parameters of the filters?"
+									"patching_rect" : [ 30.0, 780.0, 376.0, 65.0 ],
+									"text" : "This is starting to become usable.\nBut there is a couple of things to consider:\n - we need a faster way of making multiple iterations of our filter.\n - how do we choose how to set the parameters of the filters?"
 								}
 
 							}
 , 							{
 								"box" : 								{
 									"id" : "obj-27",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -4716,7 +4791,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-35",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -4751,8 +4826,8 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 92.0, 745.0, 112.0, 25.0 ],
-									"text" : "turn on the dsp"
+									"patching_rect" : [ 92.0, 745.0, 127.0, 25.0 ],
+									"text" : "1. turn on the dsp"
 								}
 
 							}
@@ -4764,8 +4839,8 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 183.0, 684.0, 201.0, 25.0 ],
-									"text" : "turn up the level to hear sound"
+									"patching_rect" : [ 183.0, 684.0, 216.0, 25.0 ],
+									"text" : "2. turn up the level to hear sound"
 								}
 
 							}
@@ -4819,8 +4894,8 @@
 									"maxclass" : "comment",
 									"numinlets" : 1,
 									"numoutlets" : 0,
-									"patching_rect" : [ 88.0, 569.0, 205.0, 25.0 ],
-									"text" : "click me to excite the resonator"
+									"patching_rect" : [ 72.0, 539.0, 219.0, 25.0 ],
+									"text" : "3. click me to excite the resonator"
 								}
 
 							}
@@ -4839,7 +4914,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-27",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -4857,7 +4932,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-26",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -4875,7 +4950,7 @@
 , 							{
 								"box" : 								{
 									"id" : "obj-25",
-									"linecolor" : [ 0.85, 0.85, 0.85, 1.0 ],
+									"linecolor" : [ 0.129412, 0.129412, 0.129412, 1.0 ],
 									"maxclass" : "live.line",
 									"numinlets" : 1,
 									"numoutlets" : 0,
@@ -5183,56 +5258,56 @@
 , 			{
 				"name" : "gp.1D-modal_resonator.gendsp",
 				"bootpath" : "~/Documents/Max 8/Packages/gp.package/code",
-				"patcherrelativepath" : "../code",
+				"patcherrelativepath" : "../../code",
 				"type" : "gDSP",
 				"implicit" : 1
 			}
 , 			{
 				"name" : "gp.1D-modal_resonator~.maxpat",
 				"bootpath" : "~/Documents/Max 8/Packages/gp.package/patchers",
-				"patcherrelativepath" : "../patchers",
+				"patcherrelativepath" : "../../patchers",
 				"type" : "JSON",
 				"implicit" : 1
 			}
 , 			{
 				"name" : "gp.resonators-poly.maxpat",
 				"bootpath" : "~/Documents/Max 8/Packages/gp.package/patchers",
-				"patcherrelativepath" : "../patchers",
+				"patcherrelativepath" : "../../patchers",
 				"type" : "JSON",
 				"implicit" : 1
 			}
 , 			{
 				"name" : "gp.resonators~.maxpat",
 				"bootpath" : "~/Documents/Max 8/Packages/gp.package/patchers",
-				"patcherrelativepath" : "../patchers",
+				"patcherrelativepath" : "../../patchers",
 				"type" : "JSON",
 				"implicit" : 1
 			}
 , 			{
 				"name" : "gp.simple_bow.gendsp",
 				"bootpath" : "~/Documents/Max 8/Packages/gp.package/code",
-				"patcherrelativepath" : "../code",
+				"patcherrelativepath" : "../../code",
 				"type" : "gDSP",
 				"implicit" : 1
 			}
 , 			{
 				"name" : "gp.simple_bow~.maxpat",
 				"bootpath" : "~/Documents/Max 8/Packages/gp.package/patchers",
-				"patcherrelativepath" : "../patchers",
+				"patcherrelativepath" : "../../patchers",
 				"type" : "JSON",
 				"implicit" : 1
 			}
 , 			{
 				"name" : "gp.simple_mallet.gendsp",
 				"bootpath" : "~/Documents/Max 8/Packages/gp.package/code",
-				"patcherrelativepath" : "../code",
+				"patcherrelativepath" : "../../code",
 				"type" : "gDSP",
 				"implicit" : 1
 			}
 , 			{
 				"name" : "gp.simple_mallet~.maxpat",
 				"bootpath" : "~/Documents/Max 8/Packages/gp.package/patchers",
-				"patcherrelativepath" : "../patchers",
+				"patcherrelativepath" : "../../patchers",
 				"type" : "JSON",
 				"implicit" : 1
 			}
@@ -5245,7 +5320,7 @@
 , 			{
 				"name" : "icon.png",
 				"bootpath" : "~/Documents/Max 8/Packages/gp.package",
-				"patcherrelativepath" : "..",
+				"patcherrelativepath" : "../..",
 				"type" : "PNG",
 				"implicit" : 1
 			}

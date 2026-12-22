@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<?xml-stylesheet href="./c74ref.xsl" type="text/xsl"?>
+
+<c74object name="gp.SOLPF~"> <!-- this to exact file name of the object -->
+    
+    <digest> <!-- The digest is a super-short description used for things such as autocompletion -->
+        Second Order Low Pass
+    </digest>
+
+    ​
+
+    <description> <!-- The description is a more detailed overview of the object, abstraction, or other file -->
+		Second Order Low Pass Filter, audio-rate.
+    </description>
+
+
+<!--METADATA-->
+    <metadatalist> <!-- useful when searching or browsing in the file browser -->
+        <metadata name="author">Giacomo_Presotto</metadata>
+        <metadata name="tag">MAX</metadata>
+        <metadata name="tag">gen</metadata>
+    </metadatalist>
+
+
+<!--INLETS-->
+    <inletlist>
+        <inlet id="0" type="message"> <!-- message, int, float, signal (and others)-->
+            <digest>Input signal</digest>
+        </inlet>
+    </inletlist>
+
+
+<!--OUTLETS-->
+    <outletlist>
+        <outlet id="0" type="float"> <!-- message, int, float, signal (and others)-->
+            <digest>Output signal</digest>
+        </outlet>
+    </outletlist>
+
+
+<!--ARGUMENTS-->
+    <objarglist>
+    </objarglist>
+
+
+<!--MESSAGES-->
+<methodlist>
+
+    <method name="fc">
+        <arglist>
+            <arg name="fc" type="float" />
+        </arglist>
+        <digest>
+            Cut frequency
+        </digest>
+        <description>
+            The cut frequency of the filter.
+        </description>
+    </method>
+
+    <method name="Q">
+        <arglist>
+            <arg name="Q" type="float" />
+        </arglist>
+        <digest>
+            Q factor
+        </digest>
+        <description>
+            The quality factor of the filter. Only available for second order filters.
+        </description>
+    </method>
+    
+    <method name="open">
+        <arglist>
+            <arg name="open" type="symbol" />
+        </arglist>
+        <digest>
+            Open the gen patcher
+        </digest>
+        <description>
+            The "open" message directly opens the gen patcher inside the abstraction.
+        </description>
+    </method>
+
+</methodlist>
+
+
+    
+
+
+<!--ATTRIBUTES-->
+    <attributelist>
+        
+        <attribute name='fc' get='1' set='1' type='float' size='1' >
+            <digest>Cut frequency</digest>
+            <description>The cut frequency of the filter.</description>
+        </attribute>
+		
+		<attribute name='Q' get='1' set='1' type='float' size='1' >
+				<digest>Q factor</digest>
+				<description>The quality factor of the filter. Only available for second order filters.</description>
+		</attribute>
+​
+    </attributelist>
+
+
+<!--SEEALSO-->
+    <seealsolist>
+		<seealso name="gp.filters"/>
+    </seealsolist>
+
+
+</c74object>
